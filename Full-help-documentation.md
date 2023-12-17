@@ -1,6 +1,6 @@
 ! - Synopsis: ! <COMMAND> - Description: Execute COMMAND in native shell. It is also possible to execute the command without the space before the slash like '!dir' for example.
 
-# - Synopsis: # - Description: Lock pshell console.
+'#' - Synopsis: # - Description: Lock pshell console.
 
 / - Synopsis: / <SEARCHSTRING> - Description: / is an alias to the search command. For more info see the help for the search command. It is also possible to search like this: '/SEARCHSTRING' (without the space after the slash).
 
