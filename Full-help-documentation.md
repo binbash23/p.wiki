@@ -1,21 +1,25 @@
 
-# COMMAND !
+# !
 
-## SYNOPSIS
- ! <COMMAND>
+**SYNOPSIS**
 
-## DESCRIPTION
+ ! \<COMMAND\>
+
+**DESCRIPTION**
+
  Execute COMMAND in native shell. It is also possible to execute the command
  without the space before the slash like '!dir' for example.
 
 
 
-# COMMAND \#
+# \#
 
-SYNOPSIS
- "#"
+**SYNOPSIS**
 
-DESCRIPTION
+ \#
+
+**DESCRIPTION**
+
  Lock pshell console.
 
 
