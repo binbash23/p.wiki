@@ -1,18 +1,16 @@
 
-COMMAND
- !
+# COMMAND !
 
-SYNOPSIS
+## SYNOPSIS
  ! <COMMAND>
 
-DESCRIPTION
+## DESCRIPTION
  Execute COMMAND in native shell. It is also possible to execute the command
  without the space before the slash like '!dir' for example.
 
 
 
-COMMAND
- "#"
+# COMMAND \#
 
 SYNOPSIS
  "#"
