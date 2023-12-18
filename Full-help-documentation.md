@@ -1,13 +1,13 @@
-
 # !
 
 **SYNOPSIS**
 
- ! \<COMMAND\>
+ ! <COMMAND>
 
 **DESCRIPTION**
 
  Execute COMMAND in native shell. It is also possible to execute the command
+
  without the space before the slash like '!dir' for example.
 
 
@@ -16,7 +16,7 @@
 
 **SYNOPSIS**
 
- \#
+ #
 
 **DESCRIPTION**
 
@@ -24,1036 +24,1242 @@
 
 
 
-COMMAND
- /
+# /
 
-SYNOPSIS
+**SYNOPSIS**
+
  / <SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  / is an alias to the search command. For more info see the help for the
+
  search command. It is also possible to search like this: '/SEARCHSTRING'
+
  (without the space after the slash).
 
 
 
-COMMAND
+# 0
+
+**SYNOPSIS**
+
  0
 
-SYNOPSIS
- 0
+**DESCRIPTION**
 
-DESCRIPTION
  Alias. This alias can be set with the alias command.
 
 
 
-COMMAND
+# 1
+
+**SYNOPSIS**
+
  1
 
-SYNOPSIS
- 1
+**DESCRIPTION**
 
-DESCRIPTION
  Alias. This alias can be set with the alias command.
 
 
 
-COMMAND
+# 10
+
+**SYNOPSIS**
+
  10
 
-SYNOPSIS
- 10
+**DESCRIPTION**
 
-DESCRIPTION
  Alias. This alias can be set with the alias command.
 
 
 
-COMMAND
+# 2
+
+**SYNOPSIS**
+
  2
 
-SYNOPSIS
- 2
+**DESCRIPTION**
 
-DESCRIPTION
  Alias. This alias can be set with the alias command.
 
 
 
-COMMAND
+# 3
+
+**SYNOPSIS**
+
  3
 
-SYNOPSIS
- 3
+**DESCRIPTION**
 
-DESCRIPTION
  Alias. This alias can be set with the alias command.
 
 
 
-COMMAND
+# 4
+
+**SYNOPSIS**
+
  4
 
-SYNOPSIS
- 4
+**DESCRIPTION**
 
-DESCRIPTION
  Alias. This alias can be set with the alias command.
 
 
 
-COMMAND
+# 5
+
+**SYNOPSIS**
+
  5
 
-SYNOPSIS
- 5
+**DESCRIPTION**
 
-DESCRIPTION
  Alias. This alias can be set with the alias command.
 
 
 
-COMMAND
+# 6
+
+**SYNOPSIS**
+
  6
 
-SYNOPSIS
- 6
+**DESCRIPTION**
 
-DESCRIPTION
  Alias. This alias can be set with the alias command.
 
 
 
-COMMAND
+# 7
+
+**SYNOPSIS**
+
  7
 
-SYNOPSIS
- 7
+**DESCRIPTION**
 
-DESCRIPTION
  Alias. This alias can be set with the alias command.
 
 
 
-COMMAND
+# 8
+
+**SYNOPSIS**
+
  8
 
-SYNOPSIS
- 8
+**DESCRIPTION**
 
-DESCRIPTION
  Alias. This alias can be set with the alias command.
 
 
 
-COMMAND
+# 9
+
+**SYNOPSIS**
+
  9
 
-SYNOPSIS
- 9
+**DESCRIPTION**
 
-DESCRIPTION
  Alias. This alias can be set with the alias command.
 
 
 
-COMMAND
+# add
+
+**SYNOPSIS**
+
  add
 
-SYNOPSIS
- add
+**DESCRIPTION**
 
-DESCRIPTION
  Add a new account.
 
 
 
-COMMAND
- alias
+# alias
 
-SYNOPSIS
+**SYNOPSIS**
+
  alias [0-9 [<COMMAND>]]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Show or set an alias. An alias is like a programmable command. Possible alias
+
  names are the numbers from 0 to 9.
+
  To set the command 'sc email' on the alias 1 you have to type: 'alias 1 sc
+
  Email'. After that you can run the command by just typing 1.
+
  To see all aliases just type 'alias'. If you want to see the command
+
  programmed on the alias 3 for example, type 'alias 3'.
+
  To unset an alias, for example the 3, type 'alias 3 -'.
 
 
 
-COMMAND
+# cc
+
+**SYNOPSIS**
+
  cc
 
-SYNOPSIS
- cc
+**DESCRIPTION**
 
-DESCRIPTION
  Clear clipboard. Remove anything from clipboard.
 
 
 
-COMMAND
+# changedropboxdbpassword
+
+**SYNOPSIS**
+
  changedropboxdbpassword
 
-SYNOPSIS
- changedropboxdbpassword
+**DESCRIPTION**
 
-DESCRIPTION
  Change password of the dropbox database.
+
  The database will be downloaded from the dropbox account and you can enter a
+
  new password. After re-encrypting the dropbox version of the database, the
+
  database will be uploaded again.
 
 
 
-COMMAND
+# changepassword
+
+**SYNOPSIS**
+
  changepassword
 
-SYNOPSIS
- changepassword
+**DESCRIPTION**
 
-DESCRIPTION
  Change the master password of current database.
+
  This can take some minutes if there are a lot accounts in it.
+
  Not only the accounts will be re-encrypted but also account history, aliases,
+
  command history and so on.
 
 
 
-COMMAND
+# changewebdavdbpassword
+
+**SYNOPSIS**
+
  changewebdavdbpassword
 
-SYNOPSIS
- changewebdavdbpassword
+**DESCRIPTION**
 
-DESCRIPTION
  Change password of the webdav database.
+
  The database will be downloaded from the dropbox account and you can enter a
+
  new password. After re-encrypting the dropbox version of the database, the
+
  database will be uploaded again. If no UUID for the webdav target is given,
+
  the eventually configured default webdav UUID from the configuration table
+
  will be taken.
 
 
 
-COMMAND
+# clear
+
+**SYNOPSIS**
+
  clear
 
-SYNOPSIS
- clear
+**DESCRIPTION**
 
-DESCRIPTION
  Clear console. The screen will be blanked.
 
 
 
-COMMAND
+# clearhistory
+
+**SYNOPSIS**
+
  clearhistory
 
-SYNOPSIS
- clearhistory
+**DESCRIPTION**
 
-DESCRIPTION
  Clear command history.
 
 
 
-COMMAND
- copypassword
+# copypassword
 
-SYNOPSIS
+**SYNOPSIS**
+
  copypassword <UUID>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Copy password from UUID to the clipboard.
 
 
 
-COMMAND
- countorphanedaccounthistoryentries
+# countorphanedaccounthistoryentries
 
-SYNOPSIS
+**SYNOPSIS**
+
  countorphanedaccounthistoryentries 
 
-DESCRIPTION
+**DESCRIPTION**
+
  Count orphaned account history entries.
 
 
 
-COMMAND
+# cplast
+
+**SYNOPSIS**
+
  cplast
 
-SYNOPSIS
- cplast
+**DESCRIPTION**
 
-DESCRIPTION
  Copy password from the latest found account to the clipboard.
 
 
 
-COMMAND
- delete
+# delete
 
-SYNOPSIS
+**SYNOPSIS**
+
  delete <UUID>|<SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Delete account with UUID. You can also invalidate the account instead of
+
  deleting it. If you do not no the UUID, use a SEARCHSTRING and you will be
+
  offered possible accounts to delete.
 
 
 
-COMMAND
+# deletedropboxdatabase
+
+**SYNOPSIS**
+
  deletedropboxdatabase
 
-SYNOPSIS
- deletedropboxdatabase
+**DESCRIPTION**
 
-DESCRIPTION
  Delete dropbox database file in the configured dropbox account.
 
 
 
-COMMAND
- deleteorphanedaccounthistoryentries
+# deleteorphanedaccounthistoryentries
 
-SYNOPSIS
+**SYNOPSIS**
+
  deleteorphanedaccounthistoryentries 
 
-DESCRIPTION
+**DESCRIPTION**
+
  Delete orphaned account history entries.
 
 
 
-COMMAND
- deletewebdavdatabase
+# deletewebdavdatabase
 
-SYNOPSIS
+**SYNOPSIS**
+
  deletewebdavdatabase [<UUID>]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Delete database file in the webdav  remote folder with the same name as the
+
  database that is currently opened. If no UUID is given, the configuration
+
  table will be searched for the default webdav account.
 
 
 
-COMMAND
- edit
+# edit
 
-SYNOPSIS
+**SYNOPSIS**
+
  edit <SEARCHSTRING>>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Edit account. If <SEARCHSTRING> matched multiple accounts, you can choose one
+
  of a list.
 
 
 
-COMMAND
+# exit
+
+**SYNOPSIS**
+
  exit
 
-SYNOPSIS
- exit
+**DESCRIPTION**
 
-DESCRIPTION
  Quit pshell.
 
 
 
-COMMAND
+# forgetaccounthistory
+
+**SYNOPSIS**
+
  forgetaccounthistory
 
-SYNOPSIS
- forgetaccounthistory
+**DESCRIPTION**
 
-DESCRIPTION
  Delete all older/archived versions of accounts.
 
 
 
-COMMAND
+# forgetdeletedaccounts
+
+**SYNOPSIS**
+
  forgetdeletedaccounts
 
-SYNOPSIS
- forgetdeletedaccounts
+**DESCRIPTION**
 
-DESCRIPTION
  Delete all entries in deleted_accounts table. This table is used and merged
+
  between databases to spread the information about which account with which
+
  UUID has been deleted. Emptying this table removes any traces of account
+
  UUID's which have existed in this database.
+
  You should empty this table on all databases. Otherwise the table will be
+
  filled again after the next merge with a database which has entries in the
+
  deleted_accounts table.
 
 
 
-COMMAND
+# generategithelp
+
+**SYNOPSIS**
+
+ generategithelp
+
+**DESCRIPTION**
+
+ Generate full help documentation in git style
+
+
+
+# generatenewdatabaseuuid
+
+**SYNOPSIS**
+
  generatenewdatabaseuuid
 
-SYNOPSIS
- generatenewdatabaseuuid
+**DESCRIPTION**
 
-DESCRIPTION
  Generate a new UUID for the current database. This is useful if you have
+
  copied the database file and want to use it as a new instance. You might also
+
  set a new database name. This is just for identifying the different database
+
  files.
 
 
 
-COMMAND
- help
+# help
 
-SYNOPSIS
+**SYNOPSIS**
+
  help [COMMAND]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Show help for all pshell commands or show the specific help description for
+
  COMMAND.
 
 
 
-COMMAND
+# helpverbose
+
+**SYNOPSIS**
+
  helpverbose
 
-SYNOPSIS
- helpverbose
+**DESCRIPTION**
 
-DESCRIPTION
  Show help for all pshell commands in one line.
 
 
 
-COMMAND
+# history
+
+**SYNOPSIS**
+
  history
 
-SYNOPSIS
- history
+**DESCRIPTION**
 
-DESCRIPTION
  Show history of all user inputs in the the pshell.
 
 
 
-COMMAND
+# idletime
+
+**SYNOPSIS**
+
  idletime
 
-SYNOPSIS
- idletime
+**DESCRIPTION**
 
-DESCRIPTION
  Show idletime in seconds after last command.
 
 
 
-COMMAND
- invalidate
+# invalidate
 
-SYNOPSIS
+**SYNOPSIS**
+
  invalidate <UUID>|<SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Invalidate account with UUID or SEARCHSTRING. If you do not know the UUID,
+
  just enter a searchstring and you will be offered possible accounts to
+
  invalidate.
+
  If you invalidate an account the account will be invisible in normal
+
  operation. If you search something, invalidated accounts are not visible
+
  unless you change the settings (see command 'help showinvalidated').
 
 
 
-COMMAND
+# list
+
+**SYNOPSIS**
+
  list
 
-SYNOPSIS
- list
+**DESCRIPTION**
 
-DESCRIPTION
  List all accounts ordered by the last change date.
 
 
 
-COMMAND
+# listdropboxfiles
+
+**SYNOPSIS**
+
  listdropboxfiles
 
-SYNOPSIS
- listdropboxfiles
+**DESCRIPTION**
 
-DESCRIPTION
  List all files in configured dropbox folder.
 
 
 
-COMMAND
+# listinvalidated
+
+**SYNOPSIS**
+
  listinvalidated
 
-SYNOPSIS
- listinvalidated
+**DESCRIPTION**
 
-DESCRIPTION
  List all invalidated accounts.
 
 
 
-COMMAND
- listsshfiles
+# listsshfiles
 
-SYNOPSIS
+**SYNOPSIS**
+
  listsshfiles [UUID]
 
-DESCRIPTION
+**DESCRIPTION**
+
  List all files in ssh folder.
 
 
 
-COMMAND
- listwebdavfiles
+# listwebdavfiles
 
-SYNOPSIS
+**SYNOPSIS**
+
  listwebdavfiles [UUID]
 
-DESCRIPTION
+**DESCRIPTION**
+
  List all files from the webdav account with UUID. If no is given, the default
+
  webdav UUID from the configuration table will be taken if exists.
 
 
 
-COMMAND
+# lock
+
+**SYNOPSIS**
+
  lock
 
-SYNOPSIS
- lock
+**DESCRIPTION**
 
-DESCRIPTION
  Lock pshell console. You will need to enter the password to unlock the pshell
+
  again
 
 
 
-COMMAND
- maxhistorysize
+# maxhistorysize
 
-SYNOPSIS
+**SYNOPSIS**
+
  maxhistorysize [MAX_SIZE]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Show current max history size or set it. This limits the amount of history
+
  entries that will be saved in the shell_history table in the database.
+
  To disable the pshell history, set this value to 0.
 
 
 
-COMMAND
+# merge2dropbox
+
+**SYNOPSIS**
+
  merge2dropbox
 
-SYNOPSIS
- merge2dropbox
+**DESCRIPTION**
 
-DESCRIPTION
  Merge local database with dropbox database copy.
 
 
 
-COMMAND
- merge2file
+# merge2file
 
-SYNOPSIS
+**SYNOPSIS**
+
  merge2file [<FILENAME>]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Merge local database with another database identified by FILENAME. If
+
  FILENAME is not given, the configuration table will be searched for a default
+
  merget target file. This can be set with: setdefaultmergetargetfile.
 
 
 
-COMMAND
- merge2ssh
+# merge2ssh
 
-SYNOPSIS
+**SYNOPSIS**
+
  merge2ssh [<UUID>]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Merge local database with a ssh target which has to be accessible with the
+
  account UUID.
+
  If UUID is not given, the configuration table will be searched for a default
+
  ssh account UUID and, if one is found, it will be used to connect to the ssh
+
  target. You can use the command 'setsshaccountuuid' to set the default ssh
+
  account UUID.
 
 
 
-COMMAND
- merge2webdav
+# merge2webdav
 
-SYNOPSIS
+**SYNOPSIS**
+
  merge2webdav [<UUID>]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Merge local database with a webdav target which has to be accessible with the
+
  account UUID.
+
  If UUID is not given, the configuration table will be searched for a default
+
  webdav account UUID and, if one is found, it will be used to connect to the
+
  webdav target. You can use the command 'setwebdavaccountuuid' to set the
+
  default webdav account UUID.
 
 
 
-COMMAND
- opendatabase
+# opendatabase
 
-SYNOPSIS
+**SYNOPSIS**
+
  opendatabase <DATABASE_FILENAME>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Try to open a p database file with the name DATABASE_FILENAME. If the
+
  database does not exist, a new one with the filename will be created.
+
  With this command you can switch between multiple p databases.
 
 
 
-COMMAND
+# quit
+
+**SYNOPSIS**
+
  quit
 
-SYNOPSIS
- quit
+**DESCRIPTION**
 
-DESCRIPTION
  Quit pshell.
 
 
 
-COMMAND
- redo
+# redo
 
-SYNOPSIS
+**SYNOPSIS**
+
  redo [<HISTORY_INDEX>|?]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Redo the last shell command. The redo command itself will not appear in the
+
  command history. You can choose the index of the command in your history if
+
  you want.
+
  If you choose no index, the latest command will be executed.
+
  If you use redo ? you will see the current command history with the indices
+
  to choose from.
 
 
 
-COMMAND
- revalidate
+# revalidate
 
-SYNOPSIS
+**SYNOPSIS**
+
  revalidate <UUID>|<SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Revalidate account with UUID or use SEARCHSTRING to find the account you want
+
  to revalidate.
 
 
 
-COMMAND
- sc
+# sc
 
-SYNOPSIS
+**SYNOPSIS**
+
  sc <SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Search for SEARCHSTRING in all accounts. If one or more account(s) match the
+
  SEARCHSTRING, the password of the first account will be copied to the
+
  clipboard.
+
  Note: Linux users need to install pyperclip3 and xclip to use the copy/paste
+
  feature!
 
 
 
-COMMAND
- sca
+# sca
 
-SYNOPSIS
+**SYNOPSIS**
+
  sca <SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Search for SEARCHSTRING in all accounts. If one or more account(s) match the
+
  SEARCHSTRING, the URL, loginname and password of the first account will be
+
  copied to the clipboard one after another.
+
  Note: Linux users need to install pyperclip3 and xclip to use the copy/paste
+
  feature!
 
 
 
-COMMAND
- scl
+# scl
 
-SYNOPSIS
+**SYNOPSIS**
+
  scl <SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Search for SEARCHSTRING in all accounts. If one or more account(s) match the
+
  SEARCHSTRING, the loginname of the first account will be copied to the
+
  clipboard.
+
  Note: Linux users need to install pyperclip3 and xclip to use the copy/paste
+
  feature!
 
 
 
-COMMAND
- scu
+# scu
 
-SYNOPSIS
+**SYNOPSIS**
+
  scu <SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Search for SEARCHSTRING in all accounts. If one or more account(s) match the
+
  SEARCHSTRING, the URL of the first account will be copied to the clipboard.
+
  Note: Linux users need to install pyperclip3 and xclip to use the copy/paste
+
  feature!
 
 
 
-COMMAND
- search
+# search
 
-SYNOPSIS
+**SYNOPSIS**
+
  search <SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Search for SEARCHSTRING in all account columns.
 
 
 
-COMMAND
- searchhelp
+# searchhelp
 
-SYNOPSIS
+**SYNOPSIS**
+
  searchhelp <SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Search for all commands that contain SEARCHSTRING.
 
 
 
-COMMAND
- searchhelpverbose
+# searchhelpverbose
 
-SYNOPSIS
+**SYNOPSIS**
+
  searchhelpverbose <SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Search for SEARCHSTRING in all help texts.
 
 
 
-COMMAND
- searchinvalidated
+# searchinvalidated
 
-SYNOPSIS
+**SYNOPSIS**
+
  searchinvalidated <SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Search for SEARCHSTRING in all columns of invalidated accounts.
 
 
 
-COMMAND
- setdatabasename
+# setdatabasename
 
-SYNOPSIS
+**SYNOPSIS**
+
  setdatabasename <NAME>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Set database to NAME. This is a logical name for the current database. To
+
  unset the database name, set it to '-'
 
 
 
-COMMAND
- setdefaultmergetargetfile
+# setdefaultmergetargetfile
 
-SYNOPSIS
+**SYNOPSIS**
+
  setdefaultmergetargetfile <UUID>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Set a default merge target file in the configuration tableThis filename will
+
  be used when merge2file is called without a target filename.
 
 
 
-COMMAND
- setdropboxapplicationuuid
+# setdropboxapplicationuuid
 
-SYNOPSIS
+**SYNOPSIS**
+
  setdropboxapplicationuuid <UUID>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Set the dropbox application account uuid in configuration.
 
 
 
-COMMAND
- setdropboxtokenuuid
+# setdropboxtokenuuid
 
-SYNOPSIS
+**SYNOPSIS**
+
  setdropboxtokenuuid <UUID>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Set the dropbox token account uuid in configuration.
 
 
 
-COMMAND
- setsshaccountuuid
+# setsshaccountuuid
 
-SYNOPSIS
+**SYNOPSIS**
+
  setsshaccountuuid <UUID>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Set a default account in the configuration table to connect to a ssh
+
  target.This account will be used if the command merge2ssh is called without
+
  an account UUID.
 
 
 
-COMMAND
- setwebdavaccountuuid
+# setwebdavaccountuuid
 
-SYNOPSIS
+**SYNOPSIS**
+
  setwebdavaccountuuid <UUID>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Set a default account in the configuration table to connect to a webdav
+
  target.This account will be used if the command merge2webdav is called
+
  without an account UUID.
 
 
 
-COMMAND
- shadowpasswords
+# shadowpasswords
 
-SYNOPSIS
+**SYNOPSIS**
+
  shadowpasswords [on|off]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Set shadow passwords to on or off in console output or show current shadow
+
  status.
+
  This is useful if you are not alone watching the output of this program on
+
  the monitor.
 
 
 
-COMMAND
- she
+# she
 
-SYNOPSIS
+**SYNOPSIS**
+
  she <SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Alias for searchhelp.
 
 
 
-COMMAND
- showaccounthistory
+# showaccounthistory
 
-SYNOPSIS
+**SYNOPSIS**
+
  showaccounthistory <UUID>|<SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Show change history of account with UUID. If you do not know the uuid, use a
+
  SEARCHSTRING and you can choose from possible existing accounts which include
+
  your SEARCHSTRING.
 
 
 
-COMMAND
+# showconfig
+
+**SYNOPSIS**
+
  showconfig
 
-SYNOPSIS
- showconfig
+**DESCRIPTION**
 
-DESCRIPTION
  Show current configuration of the environment including if account passwords
+
  are shadowed, if verbose mode is ...
 
 
 
-COMMAND
- showinvalidated
+# showinvalidated
 
-SYNOPSIS
+**SYNOPSIS**
+
  showinvalidated [on|off]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Show invalidated accounts. If empty the current status will be shown.
 
 
 
-COMMAND
+# showlinks
+
+**SYNOPSIS**
+
  showlinks
 
-SYNOPSIS
- showlinks
+**DESCRIPTION**
 
-DESCRIPTION
  Show links to github homepage, binary downloads etc.
 
 
 
-COMMAND
- showstatusonstartup
+# showstatusonstartup
 
-SYNOPSIS
+**SYNOPSIS**
+
  showstatusonstartup [on|off]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Show status when pshell starts.
 
 
 
-COMMAND
- showunmergedwarning
+# showunmergedwarning
 
-SYNOPSIS
+**SYNOPSIS**
+
  showunmergedwarning [on|off]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Show warning on startup if there are unmerged changes in local database
+
  compared to the latest known merge database.
+
  With no arguments, the current status will be shown.
 
 
 
-COMMAND
- slowprintenabled
+# slowprintenabled
 
-SYNOPSIS
+**SYNOPSIS**
+
  slowprintenabled [on|off]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Enable, disable or show the status of the slow printing feature. The slow
+
  printing feature prints lots of queries a bit slower, which looks kinda cool
+
  :) But if you think it's anoying, disable it (created for ben).
 
 
 
-COMMAND
- sp
+# sp
 
-SYNOPSIS
+**SYNOPSIS**
+
  sp <UUID>|<SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Set password for account with UUID or SEARCHSTRING. If shadow passwords is
+
  on, the password will be read hidden so that none can gather it from your
+
  screen. If you do not no the UUID, use a SEARCHSTRING and you will be offered
+
  possible accounts the change the password for.
 
 
 
-COMMAND
- sql
+# sql
 
-SYNOPSIS
+**SYNOPSIS**
+
  sql <COMMAND>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Execute COMMAND in database in native SQL language. The p database is fully
+
  accessable with sql commands.
 
 
 
-COMMAND
- st
+# st
 
-SYNOPSIS
+**SYNOPSIS**
+
  st <SEARCHSTRING>
 
-DESCRIPTION
+**DESCRIPTION**
+
  Search for SEARCHSTRING in the type field of all accounts
 
 
 
-COMMAND
+# status
+
+**SYNOPSIS**
+
  status
 
-SYNOPSIS
- status
+**DESCRIPTION**
 
-DESCRIPTION
  Show configuration and database status.
+
  A short overview of the database will be shown including number of accounts,
+
  encryption status, database name...
 
 
 
-COMMAND
- timeout
+# timeout
 
-SYNOPSIS
+**SYNOPSIS**
+
  timeout [<MINUTES>]
 
-DESCRIPTION
+**DESCRIPTION**
+
  Set the maximum pshell inactivity timeout to MINUTES before locking the
+
  pshell (0 = disable timeout). Without MINUTES the current timeout is shown.
 
 
 
-COMMAND
- trackaccounthistory
+# trackaccounthistory
 
-SYNOPSIS
+**SYNOPSIS**
+
  trackaccounthistory on|off
 
-DESCRIPTION
+**DESCRIPTION**
+
  Track the history of changed accounts. You may also want to use the command:
+
  'forgetaccounthistory' to delete all archived accounts.
 
 
 
-COMMAND
+# updatep
+
+**SYNOPSIS**
+
  updatep
 
-SYNOPSIS
- updatep
+**DESCRIPTION**
 
-DESCRIPTION
  Update p. Depending on your operating system, the latest p binary will be
+
  downloaded from git and saved in the current folder with the ending
+
  '_latest'.
+
  For windows this will be: p.exe_latest
+
  For linux this will be: p_latest
+
  You have to stop p after that and delete the old p binary and replace it with
+
  the new downloaded one.
 
 
 
-COMMAND
- verbose
+# verbose
 
-SYNOPSIS
+**SYNOPSIS**
+
  verbose on|off
 
-DESCRIPTION
+**DESCRIPTION**
+
  Show verbose account infos true or false.
+
  If verbose is on then creation, change and invalidation timestamps will be
+
  shown.
 
 
 
-COMMAND
+# version
+
+**SYNOPSIS**
+
  version
 
-SYNOPSIS
- version
+**DESCRIPTION**
 
-DESCRIPTION
  Show program version info.
 
 
