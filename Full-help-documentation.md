@@ -2,7 +2,7 @@
 
 **SYNOPSIS**
 
- ! <COMMAND>
+ ! \<COMMAND\>
 
 **DESCRIPTION**
 
@@ -16,7 +16,7 @@
 
 **SYNOPSIS**
 
- #
+ \#
 
 **DESCRIPTION**
 
@@ -28,7 +28,7 @@
 
 **SYNOPSIS**
 
- / <SEARCHSTRING>
+ / \<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -188,7 +188,7 @@
 
 **SYNOPSIS**
 
- alias [0-9 [<COMMAND>]]
+ alias [0-9 [\<COMMAND\>]]
 
 **DESCRIPTION**
 
@@ -306,7 +306,7 @@
 
 **SYNOPSIS**
 
- copypassword <UUID>
+ copypassword \<UUID\>
 
 **DESCRIPTION**
 
@@ -342,7 +342,7 @@
 
 **SYNOPSIS**
 
- delete <UUID>|<SEARCHSTRING>
+ delete \<UUID\>|\<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -382,7 +382,7 @@
 
 **SYNOPSIS**
 
- deletewebdavdatabase [<UUID>]
+ deletewebdavdatabase [\<UUID\>]
 
 **DESCRIPTION**
 
@@ -398,11 +398,11 @@
 
 **SYNOPSIS**
 
- edit <SEARCHSTRING>>
+ edit \<SEARCHSTRING\>\>
 
 **DESCRIPTION**
 
- Edit account. If <SEARCHSTRING> matched multiple accounts, you can choose one
+ Edit account. If \<SEARCHSTRING\> matched multiple accounts, you can choose one
 
  of a list.
 
@@ -540,7 +540,7 @@
 
 **SYNOPSIS**
 
- invalidate <UUID>|<SEARCHSTRING>
+ invalidate \<UUID\>|\<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -666,7 +666,7 @@
 
 **SYNOPSIS**
 
- merge2file [<FILENAME>]
+ merge2file [\<FILENAME\>]
 
 **DESCRIPTION**
 
@@ -682,7 +682,7 @@
 
 **SYNOPSIS**
 
- merge2ssh [<UUID>]
+ merge2ssh [\<UUID\>]
 
 **DESCRIPTION**
 
@@ -704,7 +704,7 @@
 
 **SYNOPSIS**
 
- merge2webdav [<UUID>]
+ merge2webdav [\<UUID\>]
 
 **DESCRIPTION**
 
@@ -726,7 +726,7 @@
 
 **SYNOPSIS**
 
- opendatabase <DATABASE_FILENAME>
+ opendatabase \<DATABASE_FILENAME\>
 
 **DESCRIPTION**
 
@@ -754,7 +754,7 @@
 
 **SYNOPSIS**
 
- redo [<HISTORY_INDEX>|?]
+ redo [\<HISTORY_INDEX\>|?]
 
 **DESCRIPTION**
 
@@ -776,7 +776,7 @@
 
 **SYNOPSIS**
 
- revalidate <UUID>|<SEARCHSTRING>
+ revalidate \<UUID\>|\<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -790,7 +790,7 @@
 
 **SYNOPSIS**
 
- sc <SEARCHSTRING>
+ sc \<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -810,7 +810,7 @@
 
 **SYNOPSIS**
 
- sca <SEARCHSTRING>
+ sca \<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -830,7 +830,7 @@
 
 **SYNOPSIS**
 
- scl <SEARCHSTRING>
+ scl \<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -850,7 +850,7 @@
 
 **SYNOPSIS**
 
- scu <SEARCHSTRING>
+ scu \<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -868,7 +868,7 @@
 
 **SYNOPSIS**
 
- search <SEARCHSTRING>
+ search \<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -880,7 +880,7 @@
 
 **SYNOPSIS**
 
- searchhelp <SEARCHSTRING>
+ searchhelp \<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -892,7 +892,7 @@
 
 **SYNOPSIS**
 
- searchhelpverbose <SEARCHSTRING>
+ searchhelpverbose \<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -904,7 +904,7 @@
 
 **SYNOPSIS**
 
- searchinvalidated <SEARCHSTRING>
+ searchinvalidated \<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -916,7 +916,7 @@
 
 **SYNOPSIS**
 
- setdatabasename <NAME>
+ setdatabasename \<NAME\>
 
 **DESCRIPTION**
 
@@ -930,7 +930,7 @@
 
 **SYNOPSIS**
 
- setdefaultmergetargetfile <UUID>
+ setdefaultmergetargetfile \<UUID\>
 
 **DESCRIPTION**
 
@@ -944,7 +944,7 @@
 
 **SYNOPSIS**
 
- setdropboxapplicationuuid <UUID>
+ setdropboxapplicationuuid \<UUID\>
 
 **DESCRIPTION**
 
@@ -956,7 +956,7 @@
 
 **SYNOPSIS**
 
- setdropboxtokenuuid <UUID>
+ setdropboxtokenuuid \<UUID\>
 
 **DESCRIPTION**
 
@@ -968,7 +968,7 @@
 
 **SYNOPSIS**
 
- setsshaccountuuid <UUID>
+ setsshaccountuuid \<UUID\>
 
 **DESCRIPTION**
 
@@ -984,7 +984,7 @@
 
 **SYNOPSIS**
 
- setwebdavaccountuuid <UUID>
+ setwebdavaccountuuid \<UUID\>
 
 **DESCRIPTION**
 
@@ -1018,7 +1018,7 @@
 
 **SYNOPSIS**
 
- she <SEARCHSTRING>
+ she \<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -1030,7 +1030,7 @@
 
 **SYNOPSIS**
 
- showaccounthistory <UUID>|<SEARCHSTRING>
+ showaccounthistory \<UUID\>|\<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -1128,7 +1128,7 @@
 
 **SYNOPSIS**
 
- sp <UUID>|<SEARCHSTRING>
+ sp \<UUID\>|\<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -1146,7 +1146,7 @@
 
 **SYNOPSIS**
 
- sql <COMMAND>
+ sql \<COMMAND\>
 
 **DESCRIPTION**
 
@@ -1160,7 +1160,7 @@
 
 **SYNOPSIS**
 
- st <SEARCHSTRING>
+ st \<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -1188,7 +1188,7 @@
 
 **SYNOPSIS**
 
- timeout [<MINUTES>]
+ timeout [\<MINUTES\>]
 
 **DESCRIPTION**
 
