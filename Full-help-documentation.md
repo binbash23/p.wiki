@@ -1,195 +1,1057 @@
-! - Synopsis: ! <COMMAND> - Description: Execute COMMAND in native shell. It is also possible to execute the command without the space before the slash like '!dir' for example.
 
-'#' - Synopsis: # - Description: Lock pshell console.
+COMMAND
+ !
 
-/ - Synopsis: / <SEARCHSTRING> - Description: / is an alias to the search command. For more info see the help for the search command. It is also possible to search like this: '/SEARCHSTRING' (without the space after the slash).
+SYNOPSIS
+ ! <COMMAND>
 
-0 - Synopsis: 0 - Description: Alias. This alias can be set with the alias command.
+DESCRIPTION
+ Execute COMMAND in native shell. It is also possible to execute the command
+ without the space before the slash like '!dir' for example.
 
-1 - Synopsis: 1 - Description: Alias. This alias can be set with the alias command.
 
-10 - Synopsis: 10 - Description: Alias. This alias can be set with the alias command.
 
-2 - Synopsis: 2 - Description: Alias. This alias can be set with the alias command.
+COMMAND
+ "#"
 
-3 - Synopsis: 3 - Description: Alias. This alias can be set with the alias command.
+SYNOPSIS
+ "#"
 
-4 - Synopsis: 4 - Description: Alias. This alias can be set with the alias command.
+DESCRIPTION
+ Lock pshell console.
 
-5 - Synopsis: 5 - Description: Alias. This alias can be set with the alias command.
 
-6 - Synopsis: 6 - Description: Alias. This alias can be set with the alias command.
 
-7 - Synopsis: 7 - Description: Alias. This alias can be set with the alias command.
+COMMAND
+ /
 
-8 - Synopsis: 8 - Description: Alias. This alias can be set with the alias command.
+SYNOPSIS
+ / <SEARCHSTRING>
 
-9 - Synopsis: 9 - Description: Alias. This alias can be set with the alias command.
+DESCRIPTION
+ / is an alias to the search command. For more info see the help for the
+ search command. It is also possible to search like this: '/SEARCHSTRING'
+ (without the space after the slash).
 
-add - Synopsis: add - Description: Add a new account.
 
-alias - Synopsis: alias [0-9 [<COMMAND>]] - Description: Show or set an alias. An alias is like a programmable command. Possible alias names are the numbers from 0 to 9.
-To set the command 'sc email' on the alias 1 you have to type: 'alias 1 sc Email'. After that you can run the command by just typing 1.
-To see all aliases just type 'alias'. If you want to see the command programmed on the alias 3 for example, type 'alias 3'.
-To unset an alias, for example the 3, type 'alias 3 -'.
 
-cc - Synopsis: cc - Description: Clear clipboard. Remove anything from clipboard.
+COMMAND
+ 0
 
-changedropboxdbpassword - Synopsis: changedropboxdbpassword - Description: Change password of the dropbox database.
-The database will be downloaded from the dropbox account and you can enter a new password. After re-encrypting the dropbox version of the database, the database will be uploaded again.
+SYNOPSIS
+ 0
 
-changepassword - Synopsis: changepassword - Description: Change the master password of current database.
-This can take some minutes if there are a lot accounts in it.
-Not only the accounts will be re-encrypted but also account history, aliases, command history and so on.
+DESCRIPTION
+ Alias. This alias can be set with the alias command.
 
-changewebdavdbpassword - Synopsis: changewebdavdbpassword - Description: Change password of the webdav database.
-The database will be downloaded from the dropbox account and you can enter a new password. After re-encrypting the dropbox version of the database, the database will be uploaded again. If no UUID for the webdav target is given, the eventually configured default webdav UUID from the configuration table will be taken.
 
-clear - Synopsis: clear - Description: Clear console. The screen will be blanked.
 
-clearhistory - Synopsis: clearhistory - Description: Clear command history.
+COMMAND
+ 1
 
-copypassword - Synopsis: copypassword <UUID> - Description: Copy password from UUID to the clipboard.
+SYNOPSIS
+ 1
 
-countorphanedaccounthistoryentries - Synopsis: countorphanedaccounthistoryentries  - Description: Count orphaned account history entries.
+DESCRIPTION
+ Alias. This alias can be set with the alias command.
 
-cplast - Synopsis: cplast - Description: Copy password from the latest found account to the clipboard.
 
-delete - Synopsis: delete <UUID>|<SEARCHSTRING> - Description: Delete account with UUID. You can also invalidate the account instead of deleting it. If you do not no the UUID, use a SEARCHSTRING and you will be offered possible accounts to delete.
 
-deletedropboxdatabase - Synopsis: deletedropboxdatabase - Description: Delete dropbox database file in the configured dropbox account.
+COMMAND
+ 10
 
-deleteorphanedaccounthistoryentries - Synopsis: deleteorphanedaccounthistoryentries  - Description: Delete orphaned account history entries.
+SYNOPSIS
+ 10
 
-deletewebdavdatabase - Synopsis: deletewebdavdatabase [<UUID>] - Description: Delete database file in the webdav  remote folder with the same name as the database that is currently opened. If no UUID is given, the configuration table will be searched for the default webdav account.
+DESCRIPTION
+ Alias. This alias can be set with the alias command.
 
-edit - Synopsis: edit <SEARCHSTRING>> - Description: Edit account. If <SEARCHSTRING> matched multiple accounts, you can choose one of a list.
 
-exit - Synopsis: exit - Description: Quit pshell.
 
-forgetaccounthistory - Synopsis: forgetaccounthistory - Description: Delete all older/archived versions of accounts.
+COMMAND
+ 2
 
-forgetdeletedaccounts - Synopsis: forgetdeletedaccounts - Description: Delete all entries in deleted_accounts table. This table is used and merged between databases to spread the information about which account with which UUID has been deleted. Emptying this table removes any traces of account UUID's which have existed in this database.
-You should empty this table on all databases. Otherwise the table will be filled again after the next merge with a database which has entries in the deleted_accounts table.
+SYNOPSIS
+ 2
 
-generatenewdatabaseuuid - Synopsis: generatenewdatabaseuuid - Description: Generate a new UUID for the current database. This is useful if you have copied the database file and want to use it as a new instance. You might also set a new database name. This is just for identifying the different database files.
+DESCRIPTION
+ Alias. This alias can be set with the alias command.
 
-help - Synopsis: help [COMMAND] - Description: Show help for all pshell commands or show the specific help description for COMMAND.
 
-helpverbose - Synopsis: helpverbose - Description: Show help for all pshell commands in one line.
 
-history - Synopsis: history - Description: Show history of all user inputs in the the pshell.
+COMMAND
+ 3
 
-idletime - Synopsis: idletime - Description: Show idletime in seconds after last command.
+SYNOPSIS
+ 3
 
-invalidate - Synopsis: invalidate <UUID>|<SEARCHSTRING> - Description: Invalidate account with UUID or SEARCHSTRING. If you do not know the UUID, just enter a searchstring and you will be offered possible accounts to invalidate.
-If you invalidate an account the account will be invisible in normal operation. If you search something, invalidated accounts are not visible unless you change the settings (see command 'help showinvalidated').
+DESCRIPTION
+ Alias. This alias can be set with the alias command.
 
-list - Synopsis: list - Description: List all accounts ordered by the last change date.
 
-listdropboxfiles - Synopsis: listdropboxfiles - Description: List all files in configured dropbox folder.
 
-listinvalidated - Synopsis: listinvalidated - Description: List all invalidated accounts.
+COMMAND
+ 4
 
-listsshfiles - Synopsis: listsshfiles [UUID] - Description: List all files in ssh folder.
+SYNOPSIS
+ 4
 
-listwebdavfiles - Synopsis: listwebdavfiles [UUID] - Description: List all files from the webdav account with UUID. If no is given, the default webdav UUID from the configuration table will be taken if exists.
+DESCRIPTION
+ Alias. This alias can be set with the alias command.
 
-lock - Synopsis: lock - Description: Lock pshell console. You will need to enter the password to unlock the pshell again
 
-maxhistorysize - Synopsis: maxhistorysize [MAX_SIZE] - Description: Show current max history size or set it. This limits the amount of history entries that will be saved in the shell_history table in the database.
-To disable the pshell history, set this value to 0.
 
-merge2dropbox - Synopsis: merge2dropbox - Description: Merge local database with dropbox database copy.
+COMMAND
+ 5
 
-merge2file - Synopsis: merge2file [<FILENAME>] - Description: Merge local database with another database identified by FILENAME. If FILENAME is not given, the configuration table will be searched for a default merget target file. This can be set with: setdefaultmergetargetfile.
+SYNOPSIS
+ 5
 
-merge2ssh - Synopsis: merge2ssh [<UUID>] - Description: Merge local database with a ssh target which has to be accessible with the account UUID.
-If UUID is not given, the configuration table will be searched for a default ssh account UUID and, if one is found, it will be used to connect to the ssh target. You can use the command 'setsshaccountuuid' to set the default ssh account UUID.
+DESCRIPTION
+ Alias. This alias can be set with the alias command.
 
-merge2webdav - Synopsis: merge2webdav [<UUID>] - Description: Merge local database with a webdav target which has to be accessible with the account UUID.
-If UUID is not given, the configuration table will be searched for a default webdav account UUID and, if one is found, it will be used to connect to the webdav target. You can use the command 'setwebdavaccountuuid' to set the default webdav account UUID.
 
-opendatabase - Synopsis: opendatabase <DATABASE_FILENAME> - Description: Try to open a p database file with the name DATABASE_FILENAME. If the database does not exist, a new one with the filename will be created.
-With this command you can switch between multiple p databases.
 
-quit - Synopsis: quit - Description: Quit pshell.
+COMMAND
+ 6
 
-redo - Synopsis: redo [<HISTORY_INDEX>|?] - Description: Redo the last shell command. The redo command itself will not appear in the command history. You can choose the index of the command in your history if you want.
-If you choose no index, the latest command will be executed.
-If you use redo ? you will see the current command history with the indices to choose from.
+SYNOPSIS
+ 6
 
-revalidate - Synopsis: revalidate <UUID>|<SEARCHSTRING> - Description: Revalidate account with UUID or use SEARCHSTRING to find the account you want to revalidate.
+DESCRIPTION
+ Alias. This alias can be set with the alias command.
 
-sc - Synopsis: sc <SEARCHSTRING> - Description: Search for SEARCHSTRING in all accounts. If one or more account(s) match the SEARCHSTRING, the password of the first account will be copied to the clipboard.
-Note: Linux users need to install pyperclip3 and xclip to use the copy/paste feature!
 
-sca - Synopsis: sca <SEARCHSTRING> - Description: Search for SEARCHSTRING in all accounts. If one or more account(s) match the SEARCHSTRING, the URL, loginname and password of the first account will be copied to the clipboard one after another. 
-Note: Linux users need to install pyperclip3 and xclip to use the copy/paste feature!
 
-scl - Synopsis: scl <SEARCHSTRING> - Description: Search for SEARCHSTRING in all accounts. If one or more account(s) match the SEARCHSTRING, the loginname of the first account will be copied to the clipboard.
-Note: Linux users need to install pyperclip3 and xclip to use the copy/paste feature!
+COMMAND
+ 7
 
-scu - Synopsis: scu <SEARCHSTRING> - Description: Search for SEARCHSTRING in all accounts. If one or more account(s) match the SEARCHSTRING, the URL of the first account will be copied to the clipboard.
-Note: Linux users need to install pyperclip3 and xclip to use the copy/paste feature!
+SYNOPSIS
+ 7
 
-search - Synopsis: search <SEARCHSTRING> - Description: Search for SEARCHSTRING in all account columns.
+DESCRIPTION
+ Alias. This alias can be set with the alias command.
 
-searchhelp - Synopsis: searchhelp <SEARCHSTRING> - Description: Search for all commands that contain SEARCHSTRING.
 
-searchhelpverbose - Synopsis: searchhelpverbose <SEARCHSTRING> - Description: Search for SEARCHSTRING in all help texts.
 
-searchinvalidated - Synopsis: searchinvalidated <SEARCHSTRING> - Description: Search for SEARCHSTRING in all columns of invalidated accounts.
+COMMAND
+ 8
 
-setdatabasename - Synopsis: setdatabasename <NAME> - Description: Set database to NAME. This is a logical name for the current database. To unset the database name, set it to '-'
+SYNOPSIS
+ 8
 
-setdefaultmergetargetfile - Synopsis: setdefaultmergetargetfile <UUID> - Description: Set a default merge target file in the configuration tableThis filename will be used when merge2file is called without a target filename.
+DESCRIPTION
+ Alias. This alias can be set with the alias command.
 
-setdropboxapplicationuuid - Synopsis: setdropboxapplicationuuid <UUID> - Description: Set the dropbox application account uuid in configuration.
 
-setdropboxtokenuuid - Synopsis: setdropboxtokenuuid <UUID> - Description: Set the dropbox token account uuid in configuration.
 
-setsshaccountuuid - Synopsis: setsshaccountuuid <UUID> - Description: Set a default account in the configuration table to connect to a ssh target.This account will be used if the command merge2ssh is called without an account UUID.
+COMMAND
+ 9
 
-setwebdavaccountuuid - Synopsis: setwebdavaccountuuid <UUID> - Description: Set a default account in the configuration table to connect to a webdav target.This account will be used if the command merge2webdav is called without an account UUID.
+SYNOPSIS
+ 9
 
-shadowpasswords - Synopsis: shadowpasswords [on|off] - Description: Set shadow passwords to on or off in console output or show current shadow status.
-This is useful if you are not alone watching the output of this program on the monitor.
+DESCRIPTION
+ Alias. This alias can be set with the alias command.
 
-showaccounthistory - Synopsis: showaccounthistory <UUID>|<SEARCHSTRING> - Description: Show change history of account with UUID. If you do not know the uuid, use a SEARCHSTRING and you can choose from possible existing accounts which include your SEARCHSTRING.
 
-showconfig - Synopsis: showconfig - Description: Show current configuration of the environment including if account passwords are shadowed, if verbose mode is ...
 
-showinvalidated - Synopsis: showinvalidated [on|off] - Description: Show invalidated accounts. If empty the current status will be shown.
+COMMAND
+ add
 
-showlinks - Synopsis: showlinks - Description: Show links to github homepage, binary downloads etc.
+SYNOPSIS
+ add
 
-showstatusonstartup - Synopsis: showstatusonstartup [on|off] - Description: Show status when pshell starts.
+DESCRIPTION
+ Add a new account.
 
-showunmergedwarning - Synopsis: showunmergedwarning [on|off] - Description: Show warning on startup if there are unmerged changes in local database compared to the latest known merge database.
-With no arguments, the current status will be shown.
 
-slowprintenabled - Synopsis: slowprintenabled [on|off] - Description: Enable, disable or show the status of the slow printing feature. The slow printing feature prints lots of queries a bit slower, which looks kinda cool :) But if you think it's anoying, disable it (created for ben).
 
-sp - Synopsis: sp <UUID>|<SEARCHSTRING> - Description: Set password for account with UUID or SEARCHSTRING. If shadow passwords is on, the password will be read hidden so that none can gather it from your screen. If you do not no the UUID, use a SEARCHSTRING and you will be offered possible accounts the change the password for.
+COMMAND
+ alias
 
-sql - Synopsis: sql <COMMAND> - Description: Execute COMMAND in database in native SQL language. The p database is fully accessable with sql commands.
+SYNOPSIS
+ alias [0-9 [<COMMAND>]]
 
-st - Synopsis: st <SEARCHSTRING> - Description: Search for SEARCHSTRING in the type field of all accounts
+DESCRIPTION
+ Show or set an alias. An alias is like a programmable command. Possible alias
+ names are the numbers from 0 to 9.
+ To set the command 'sc email' on the alias 1 you have to type: 'alias 1 sc
+ Email'. After that you can run the command by just typing 1.
+ To see all aliases just type 'alias'. If you want to see the command
+ programmed on the alias 3 for example, type 'alias 3'.
+ To unset an alias, for example the 3, type 'alias 3 -'.
 
-status - Synopsis: status - Description: Show configuration and database status.
-A short overview of the database will be shown including number of accounts, encryption status, database name...
 
-timeout - Synopsis: timeout [<MINUTES>] - Description: Set the maximum pshell inactivity timeout to MINUTES before locking the pshell (0 = disable timeout). Without MINUTES the current timeout is shown.
 
-trackaccounthistory - Synopsis: trackaccounthistory on|off - Description: Track the history of changed accounts. You may also want to use the command: 'forgetaccounthistory' to delete all archived accounts.
+COMMAND
+ cc
 
-updatep - Synopsis: updatep - Description: Update p. Depending on your operating system, the latest p binary will be downloaded from git and saved in the current folder with the ending '_latest'.
-For windows this will be: p.exe_latest
-For linux this will be: p_latest
-You have to stop p after that and delete the old p binary and replace it with the new downloaded one.
+SYNOPSIS
+ cc
 
-verbose - Synopsis: verbose on|off - Description: Show verbose account infos true or false.
-If verbose is on then creation, change and invalidation timestamps will be shown.
+DESCRIPTION
+ Clear clipboard. Remove anything from clipboard.
 
-version - Synopsis: version - Description: Show program version info.
+
+
+COMMAND
+ changedropboxdbpassword
+
+SYNOPSIS
+ changedropboxdbpassword
+
+DESCRIPTION
+ Change password of the dropbox database.
+ The database will be downloaded from the dropbox account and you can enter a
+ new password. After re-encrypting the dropbox version of the database, the
+ database will be uploaded again.
+
+
+
+COMMAND
+ changepassword
+
+SYNOPSIS
+ changepassword
+
+DESCRIPTION
+ Change the master password of current database.
+ This can take some minutes if there are a lot accounts in it.
+ Not only the accounts will be re-encrypted but also account history, aliases,
+ command history and so on.
+
+
+
+COMMAND
+ changewebdavdbpassword
+
+SYNOPSIS
+ changewebdavdbpassword
+
+DESCRIPTION
+ Change password of the webdav database.
+ The database will be downloaded from the dropbox account and you can enter a
+ new password. After re-encrypting the dropbox version of the database, the
+ database will be uploaded again. If no UUID for the webdav target is given,
+ the eventually configured default webdav UUID from the configuration table
+ will be taken.
+
+
+
+COMMAND
+ clear
+
+SYNOPSIS
+ clear
+
+DESCRIPTION
+ Clear console. The screen will be blanked.
+
+
+
+COMMAND
+ clearhistory
+
+SYNOPSIS
+ clearhistory
+
+DESCRIPTION
+ Clear command history.
+
+
+
+COMMAND
+ copypassword
+
+SYNOPSIS
+ copypassword <UUID>
+
+DESCRIPTION
+ Copy password from UUID to the clipboard.
+
+
+
+COMMAND
+ countorphanedaccounthistoryentries
+
+SYNOPSIS
+ countorphanedaccounthistoryentries 
+
+DESCRIPTION
+ Count orphaned account history entries.
+
+
+
+COMMAND
+ cplast
+
+SYNOPSIS
+ cplast
+
+DESCRIPTION
+ Copy password from the latest found account to the clipboard.
+
+
+
+COMMAND
+ delete
+
+SYNOPSIS
+ delete <UUID>|<SEARCHSTRING>
+
+DESCRIPTION
+ Delete account with UUID. You can also invalidate the account instead of
+ deleting it. If you do not no the UUID, use a SEARCHSTRING and you will be
+ offered possible accounts to delete.
+
+
+
+COMMAND
+ deletedropboxdatabase
+
+SYNOPSIS
+ deletedropboxdatabase
+
+DESCRIPTION
+ Delete dropbox database file in the configured dropbox account.
+
+
+
+COMMAND
+ deleteorphanedaccounthistoryentries
+
+SYNOPSIS
+ deleteorphanedaccounthistoryentries 
+
+DESCRIPTION
+ Delete orphaned account history entries.
+
+
+
+COMMAND
+ deletewebdavdatabase
+
+SYNOPSIS
+ deletewebdavdatabase [<UUID>]
+
+DESCRIPTION
+ Delete database file in the webdav  remote folder with the same name as the
+ database that is currently opened. If no UUID is given, the configuration
+ table will be searched for the default webdav account.
+
+
+
+COMMAND
+ edit
+
+SYNOPSIS
+ edit <SEARCHSTRING>>
+
+DESCRIPTION
+ Edit account. If <SEARCHSTRING> matched multiple accounts, you can choose one
+ of a list.
+
+
+
+COMMAND
+ exit
+
+SYNOPSIS
+ exit
+
+DESCRIPTION
+ Quit pshell.
+
+
+
+COMMAND
+ forgetaccounthistory
+
+SYNOPSIS
+ forgetaccounthistory
+
+DESCRIPTION
+ Delete all older/archived versions of accounts.
+
+
+
+COMMAND
+ forgetdeletedaccounts
+
+SYNOPSIS
+ forgetdeletedaccounts
+
+DESCRIPTION
+ Delete all entries in deleted_accounts table. This table is used and merged
+ between databases to spread the information about which account with which
+ UUID has been deleted. Emptying this table removes any traces of account
+ UUID's which have existed in this database.
+ You should empty this table on all databases. Otherwise the table will be
+ filled again after the next merge with a database which has entries in the
+ deleted_accounts table.
+
+
+
+COMMAND
+ generatenewdatabaseuuid
+
+SYNOPSIS
+ generatenewdatabaseuuid
+
+DESCRIPTION
+ Generate a new UUID for the current database. This is useful if you have
+ copied the database file and want to use it as a new instance. You might also
+ set a new database name. This is just for identifying the different database
+ files.
+
+
+
+COMMAND
+ help
+
+SYNOPSIS
+ help [COMMAND]
+
+DESCRIPTION
+ Show help for all pshell commands or show the specific help description for
+ COMMAND.
+
+
+
+COMMAND
+ helpverbose
+
+SYNOPSIS
+ helpverbose
+
+DESCRIPTION
+ Show help for all pshell commands in one line.
+
+
+
+COMMAND
+ history
+
+SYNOPSIS
+ history
+
+DESCRIPTION
+ Show history of all user inputs in the the pshell.
+
+
+
+COMMAND
+ idletime
+
+SYNOPSIS
+ idletime
+
+DESCRIPTION
+ Show idletime in seconds after last command.
+
+
+
+COMMAND
+ invalidate
+
+SYNOPSIS
+ invalidate <UUID>|<SEARCHSTRING>
+
+DESCRIPTION
+ Invalidate account with UUID or SEARCHSTRING. If you do not know the UUID,
+ just enter a searchstring and you will be offered possible accounts to
+ invalidate.
+ If you invalidate an account the account will be invisible in normal
+ operation. If you search something, invalidated accounts are not visible
+ unless you change the settings (see command 'help showinvalidated').
+
+
+
+COMMAND
+ list
+
+SYNOPSIS
+ list
+
+DESCRIPTION
+ List all accounts ordered by the last change date.
+
+
+
+COMMAND
+ listdropboxfiles
+
+SYNOPSIS
+ listdropboxfiles
+
+DESCRIPTION
+ List all files in configured dropbox folder.
+
+
+
+COMMAND
+ listinvalidated
+
+SYNOPSIS
+ listinvalidated
+
+DESCRIPTION
+ List all invalidated accounts.
+
+
+
+COMMAND
+ listsshfiles
+
+SYNOPSIS
+ listsshfiles [UUID]
+
+DESCRIPTION
+ List all files in ssh folder.
+
+
+
+COMMAND
+ listwebdavfiles
+
+SYNOPSIS
+ listwebdavfiles [UUID]
+
+DESCRIPTION
+ List all files from the webdav account with UUID. If no is given, the default
+ webdav UUID from the configuration table will be taken if exists.
+
+
+
+COMMAND
+ lock
+
+SYNOPSIS
+ lock
+
+DESCRIPTION
+ Lock pshell console. You will need to enter the password to unlock the pshell
+ again
+
+
+
+COMMAND
+ maxhistorysize
+
+SYNOPSIS
+ maxhistorysize [MAX_SIZE]
+
+DESCRIPTION
+ Show current max history size or set it. This limits the amount of history
+ entries that will be saved in the shell_history table in the database.
+ To disable the pshell history, set this value to 0.
+
+
+
+COMMAND
+ merge2dropbox
+
+SYNOPSIS
+ merge2dropbox
+
+DESCRIPTION
+ Merge local database with dropbox database copy.
+
+
+
+COMMAND
+ merge2file
+
+SYNOPSIS
+ merge2file [<FILENAME>]
+
+DESCRIPTION
+ Merge local database with another database identified by FILENAME. If
+ FILENAME is not given, the configuration table will be searched for a default
+ merget target file. This can be set with: setdefaultmergetargetfile.
+
+
+
+COMMAND
+ merge2ssh
+
+SYNOPSIS
+ merge2ssh [<UUID>]
+
+DESCRIPTION
+ Merge local database with a ssh target which has to be accessible with the
+ account UUID.
+ If UUID is not given, the configuration table will be searched for a default
+ ssh account UUID and, if one is found, it will be used to connect to the ssh
+ target. You can use the command 'setsshaccountuuid' to set the default ssh
+ account UUID.
+
+
+
+COMMAND
+ merge2webdav
+
+SYNOPSIS
+ merge2webdav [<UUID>]
+
+DESCRIPTION
+ Merge local database with a webdav target which has to be accessible with the
+ account UUID.
+ If UUID is not given, the configuration table will be searched for a default
+ webdav account UUID and, if one is found, it will be used to connect to the
+ webdav target. You can use the command 'setwebdavaccountuuid' to set the
+ default webdav account UUID.
+
+
+
+COMMAND
+ opendatabase
+
+SYNOPSIS
+ opendatabase <DATABASE_FILENAME>
+
+DESCRIPTION
+ Try to open a p database file with the name DATABASE_FILENAME. If the
+ database does not exist, a new one with the filename will be created.
+ With this command you can switch between multiple p databases.
+
+
+
+COMMAND
+ quit
+
+SYNOPSIS
+ quit
+
+DESCRIPTION
+ Quit pshell.
+
+
+
+COMMAND
+ redo
+
+SYNOPSIS
+ redo [<HISTORY_INDEX>|?]
+
+DESCRIPTION
+ Redo the last shell command. The redo command itself will not appear in the
+ command history. You can choose the index of the command in your history if
+ you want.
+ If you choose no index, the latest command will be executed.
+ If you use redo ? you will see the current command history with the indices
+ to choose from.
+
+
+
+COMMAND
+ revalidate
+
+SYNOPSIS
+ revalidate <UUID>|<SEARCHSTRING>
+
+DESCRIPTION
+ Revalidate account with UUID or use SEARCHSTRING to find the account you want
+ to revalidate.
+
+
+
+COMMAND
+ sc
+
+SYNOPSIS
+ sc <SEARCHSTRING>
+
+DESCRIPTION
+ Search for SEARCHSTRING in all accounts. If one or more account(s) match the
+ SEARCHSTRING, the password of the first account will be copied to the
+ clipboard.
+ Note: Linux users need to install pyperclip3 and xclip to use the copy/paste
+ feature!
+
+
+
+COMMAND
+ sca
+
+SYNOPSIS
+ sca <SEARCHSTRING>
+
+DESCRIPTION
+ Search for SEARCHSTRING in all accounts. If one or more account(s) match the
+ SEARCHSTRING, the URL, loginname and password of the first account will be
+ copied to the clipboard one after another.
+ Note: Linux users need to install pyperclip3 and xclip to use the copy/paste
+ feature!
+
+
+
+COMMAND
+ scl
+
+SYNOPSIS
+ scl <SEARCHSTRING>
+
+DESCRIPTION
+ Search for SEARCHSTRING in all accounts. If one or more account(s) match the
+ SEARCHSTRING, the loginname of the first account will be copied to the
+ clipboard.
+ Note: Linux users need to install pyperclip3 and xclip to use the copy/paste
+ feature!
+
+
+
+COMMAND
+ scu
+
+SYNOPSIS
+ scu <SEARCHSTRING>
+
+DESCRIPTION
+ Search for SEARCHSTRING in all accounts. If one or more account(s) match the
+ SEARCHSTRING, the URL of the first account will be copied to the clipboard.
+ Note: Linux users need to install pyperclip3 and xclip to use the copy/paste
+ feature!
+
+
+
+COMMAND
+ search
+
+SYNOPSIS
+ search <SEARCHSTRING>
+
+DESCRIPTION
+ Search for SEARCHSTRING in all account columns.
+
+
+
+COMMAND
+ searchhelp
+
+SYNOPSIS
+ searchhelp <SEARCHSTRING>
+
+DESCRIPTION
+ Search for all commands that contain SEARCHSTRING.
+
+
+
+COMMAND
+ searchhelpverbose
+
+SYNOPSIS
+ searchhelpverbose <SEARCHSTRING>
+
+DESCRIPTION
+ Search for SEARCHSTRING in all help texts.
+
+
+
+COMMAND
+ searchinvalidated
+
+SYNOPSIS
+ searchinvalidated <SEARCHSTRING>
+
+DESCRIPTION
+ Search for SEARCHSTRING in all columns of invalidated accounts.
+
+
+
+COMMAND
+ setdatabasename
+
+SYNOPSIS
+ setdatabasename <NAME>
+
+DESCRIPTION
+ Set database to NAME. This is a logical name for the current database. To
+ unset the database name, set it to '-'
+
+
+
+COMMAND
+ setdefaultmergetargetfile
+
+SYNOPSIS
+ setdefaultmergetargetfile <UUID>
+
+DESCRIPTION
+ Set a default merge target file in the configuration tableThis filename will
+ be used when merge2file is called without a target filename.
+
+
+
+COMMAND
+ setdropboxapplicationuuid
+
+SYNOPSIS
+ setdropboxapplicationuuid <UUID>
+
+DESCRIPTION
+ Set the dropbox application account uuid in configuration.
+
+
+
+COMMAND
+ setdropboxtokenuuid
+
+SYNOPSIS
+ setdropboxtokenuuid <UUID>
+
+DESCRIPTION
+ Set the dropbox token account uuid in configuration.
+
+
+
+COMMAND
+ setsshaccountuuid
+
+SYNOPSIS
+ setsshaccountuuid <UUID>
+
+DESCRIPTION
+ Set a default account in the configuration table to connect to a ssh
+ target.This account will be used if the command merge2ssh is called without
+ an account UUID.
+
+
+
+COMMAND
+ setwebdavaccountuuid
+
+SYNOPSIS
+ setwebdavaccountuuid <UUID>
+
+DESCRIPTION
+ Set a default account in the configuration table to connect to a webdav
+ target.This account will be used if the command merge2webdav is called
+ without an account UUID.
+
+
+
+COMMAND
+ shadowpasswords
+
+SYNOPSIS
+ shadowpasswords [on|off]
+
+DESCRIPTION
+ Set shadow passwords to on or off in console output or show current shadow
+ status.
+ This is useful if you are not alone watching the output of this program on
+ the monitor.
+
+
+
+COMMAND
+ she
+
+SYNOPSIS
+ she <SEARCHSTRING>
+
+DESCRIPTION
+ Alias for searchhelp.
+
+
+
+COMMAND
+ showaccounthistory
+
+SYNOPSIS
+ showaccounthistory <UUID>|<SEARCHSTRING>
+
+DESCRIPTION
+ Show change history of account with UUID. If you do not know the uuid, use a
+ SEARCHSTRING and you can choose from possible existing accounts which include
+ your SEARCHSTRING.
+
+
+
+COMMAND
+ showconfig
+
+SYNOPSIS
+ showconfig
+
+DESCRIPTION
+ Show current configuration of the environment including if account passwords
+ are shadowed, if verbose mode is ...
+
+
+
+COMMAND
+ showinvalidated
+
+SYNOPSIS
+ showinvalidated [on|off]
+
+DESCRIPTION
+ Show invalidated accounts. If empty the current status will be shown.
+
+
+
+COMMAND
+ showlinks
+
+SYNOPSIS
+ showlinks
+
+DESCRIPTION
+ Show links to github homepage, binary downloads etc.
+
+
+
+COMMAND
+ showstatusonstartup
+
+SYNOPSIS
+ showstatusonstartup [on|off]
+
+DESCRIPTION
+ Show status when pshell starts.
+
+
+
+COMMAND
+ showunmergedwarning
+
+SYNOPSIS
+ showunmergedwarning [on|off]
+
+DESCRIPTION
+ Show warning on startup if there are unmerged changes in local database
+ compared to the latest known merge database.
+ With no arguments, the current status will be shown.
+
+
+
+COMMAND
+ slowprintenabled
+
+SYNOPSIS
+ slowprintenabled [on|off]
+
+DESCRIPTION
+ Enable, disable or show the status of the slow printing feature. The slow
+ printing feature prints lots of queries a bit slower, which looks kinda cool
+ :) But if you think it's anoying, disable it (created for ben).
+
+
+
+COMMAND
+ sp
+
+SYNOPSIS
+ sp <UUID>|<SEARCHSTRING>
+
+DESCRIPTION
+ Set password for account with UUID or SEARCHSTRING. If shadow passwords is
+ on, the password will be read hidden so that none can gather it from your
+ screen. If you do not no the UUID, use a SEARCHSTRING and you will be offered
+ possible accounts the change the password for.
+
+
+
+COMMAND
+ sql
+
+SYNOPSIS
+ sql <COMMAND>
+
+DESCRIPTION
+ Execute COMMAND in database in native SQL language. The p database is fully
+ accessable with sql commands.
+
+
+
+COMMAND
+ st
+
+SYNOPSIS
+ st <SEARCHSTRING>
+
+DESCRIPTION
+ Search for SEARCHSTRING in the type field of all accounts
+
+
+
+COMMAND
+ status
+
+SYNOPSIS
+ status
+
+DESCRIPTION
+ Show configuration and database status.
+ A short overview of the database will be shown including number of accounts,
+ encryption status, database name...
+
+
+
+COMMAND
+ timeout
+
+SYNOPSIS
+ timeout [<MINUTES>]
+
+DESCRIPTION
+ Set the maximum pshell inactivity timeout to MINUTES before locking the
+ pshell (0 = disable timeout). Without MINUTES the current timeout is shown.
+
+
+
+COMMAND
+ trackaccounthistory
+
+SYNOPSIS
+ trackaccounthistory on|off
+
+DESCRIPTION
+ Track the history of changed accounts. You may also want to use the command:
+ 'forgetaccounthistory' to delete all archived accounts.
+
+
+
+COMMAND
+ updatep
+
+SYNOPSIS
+ updatep
+
+DESCRIPTION
+ Update p. Depending on your operating system, the latest p binary will be
+ downloaded from git and saved in the current folder with the ending
+ '_latest'.
+ For windows this will be: p.exe_latest
+ For linux this will be: p_latest
+ You have to stop p after that and delete the old p binary and replace it with
+ the new downloaded one.
+
+
+
+COMMAND
+ verbose
+
+SYNOPSIS
+ verbose on|off
+
+DESCRIPTION
+ Show verbose account infos true or false.
+ If verbose is on then creation, change and invalidation timestamps will be
+ shown.
+
+
+
+COMMAND
+ version
+
+SYNOPSIS
+ version
+
+DESCRIPTION
+ Show program version info.
+
+
