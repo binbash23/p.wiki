@@ -198,13 +198,23 @@
 
  To set the command 'sc email' on the alias 1 you have to type: 'alias 1 sc
 
- Email'. After that you can run the command by just typing 1.
+ Email'. After that you can run the command by just typing '1'.
 
  To see all aliases just type 'alias'. If you want to see the command
 
  programmed on the alias 3 for example, type 'alias 3'.
 
  To unset an alias, for example the 3, type 'alias 3 -'.
+
+ It is possible to combine multiple commands in one alias with separating the
+
+ commands by a semicolon.
+
+ Example: 'alias 1 status;version'
+
+ This will execute the command 'status' and after that the command 'version'
+
+ when you type '1' on the command line.
 
 
 
@@ -1261,5 +1271,6 @@
 **DESCRIPTION**
 
  Show program version info.
+
 
 
