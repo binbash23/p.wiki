@@ -266,6 +266,28 @@
 
 
 
+# changesshdbpassword
+
+**SYNOPSIS**
+
+ changesshdbpassword
+
+**DESCRIPTION**
+
+ Change password of the ssh database.
+
+ The database will be downloaded from the ssh account and you can enter a new
+
+ password. After re-encrypting the ssh version of the database, the database
+
+ will be uploaded again. If no UUID for the ssh target is given, the
+
+ eventually configured default ssh UUID from the configuration table will be
+
+ taken.
+
+
+
 # changewebdavdbpassword
 
 **SYNOPSIS**
@@ -385,6 +407,22 @@
 **DESCRIPTION**
 
  Delete orphaned account history entries.
+
+
+
+# deletesshdatabase
+
+**SYNOPSIS**
+
+ deletesshdatabase [\<UUID\>]
+
+**DESCRIPTION**
+
+ Delete database file in the ssh  remote folder with the same name as the
+
+ database that is currently opened. If no UUID is given, the configuration
+
+ table will be searched for the default ssh account.
 
 
 
