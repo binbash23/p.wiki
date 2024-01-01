@@ -1128,6 +1128,18 @@
 
 
 
+# showmergehistory
+
+**SYNOPSIS**
+
+ showmergehistory
+
+**DESCRIPTION**
+
+ Show the history of all database merge events.
+
+
+
 # showstatusonstartup
 
 **SYNOPSIS**
