@@ -230,6 +230,22 @@
 
 
 
+# changedropboxdbname
+
+**SYNOPSIS**
+
+ changedropboxdbname
+
+**DESCRIPTION**
+
+ Change database name of the dropbox database.
+
+ The database will be downloaded from the dropbox account and you can enter a
+
+ new database name. Then the database will be uploaded again.
+
+
+
 # changedropboxdbpassword
 
 **SYNOPSIS**
@@ -266,11 +282,31 @@
 
 
 
+# changesshdbname
+
+**SYNOPSIS**
+
+ changesshdbname [\<UUID\>]
+
+**DESCRIPTION**
+
+ Change the database name of the ssh database.
+
+ The database will be downloaded from the ssh account and you can enter a new
+
+ database name. Then the database will be uploaded again. If no UUID for the
+
+ ssh target is given, the eventually configured default ssh UUID from the
+
+ configuration table will be taken.
+
+
+
 # changesshdbpassword
 
 **SYNOPSIS**
 
- changesshdbpassword
+ changesshdbpassword [\<UUID\>]
 
 **DESCRIPTION**
 
@@ -288,19 +324,39 @@
 
 
 
+# changewebdavdbname
+
+**SYNOPSIS**
+
+ changewebdavdbname [\<UUID\>]
+
+**DESCRIPTION**
+
+ Change the database name of the webdav database.
+
+ The database will be downloaded from the webdav account and you can enter a
+
+ new database name. Then the database will be uploaded again. If no UUID for
+
+ the webdav target is given, the eventually configured default webdav UUID
+
+ from the configuration table will be taken.
+
+
+
 # changewebdavdbpassword
 
 **SYNOPSIS**
 
- changewebdavdbpassword
+ changewebdavdbpassword [\<UUID\>]
 
 **DESCRIPTION**
 
  Change password of the webdav database.
 
- The database will be downloaded from the dropbox account and you can enter a
+ The database will be downloaded from the webdav account and you can enter a
 
- new password. After re-encrypting the dropbox version of the database, the
+ new password. After re-encrypting the webdav version of the database, the
 
  database will be uploaded again. If no UUID for the webdav target is given,
 
