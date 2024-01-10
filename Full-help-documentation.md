@@ -498,6 +498,20 @@
 
 
 
+# duplicate
+
+**SYNOPSIS**
+
+ duplicate \<UUID\>|\<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ Duplicate account with UUID into a new account. You can also use a
+
+ SEARCHSTRING to identify the account to be duplicated.
+
+
+
 # edit
 
 **SYNOPSIS**
@@ -826,6 +840,30 @@
 
 
 
+# mergewith
+
+**SYNOPSIS**
+
+ mergewith \<UUID\>|SEARCHSTRING
+
+**DESCRIPTION**
+
+ Merge with with the account with UUID or the account that matches
+
+ SEARCHSTRING.
+
+ If SEARCHSTRING is not a unique account you will be asked, which account
+
+ should be used.
+
+ The target account has to have the attribute connector_type set to one of
+
+ these values:
+
+ file, ssh, webdav
+
+
+
 # opendatabase
 
 **SYNOPSIS**
@@ -1034,13 +1072,13 @@
 
 **SYNOPSIS**
 
- setdefaultmergetargetfile \<UUID\>
+ setdefaultmergetargetfile FILENAME
 
 **DESCRIPTION**
 
- Set a default merge target file in the configuration tableThis filename will
+ Set a default merge target file in the configuration table. This filename
 
- be used when merge2file is called without a target filename.
+ will be used when merge2file is called without a target filename.
 
 
 
@@ -1208,6 +1246,20 @@
 
 
 
+# showunmergedchanges
+
+**SYNOPSIS**
+
+ showunmergedchanges
+
+**DESCRIPTION**
+
+ Show all changes since the last successfully merge event. This includes new
+
+ created accounts, changed accounts and the uuids of deleted accounts.
+
+
+
 # showunmergedwarning
 
 **SYNOPSIS**
@@ -1336,19 +1388,9 @@
 
 **DESCRIPTION**
 
- Update p. Depending on your operating system, the latest p binary will be
+ Update p program. This command will download the latest p exceutable from
 
- downloaded from git and saved in the current folder with the ending
-
- '_latest'.
-
- For windows this will be: p.exe_latest
-
- For linux this will be: p_latest
-
- You have to stop p after that and delete the old p binary and replace it with
-
- the new downloaded one.
+ git.
 
 
 
