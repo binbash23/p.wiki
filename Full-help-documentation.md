@@ -634,11 +634,15 @@
 
 **SYNOPSIS**
 
- history
+ history [MAX_ENTRIES]
 
 **DESCRIPTION**
 
  Show history of all user inputs in the the pshell.
+
+ If MAX_ENTRIES is set, only the latest MAX_ENTRIES of the command history
+
+ will be displayed.
 
 
 
