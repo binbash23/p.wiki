@@ -1256,7 +1256,7 @@
 
  Show all changes since the last successfully merge event. This includes new
 
- created accounts, changed accounts and the uuids of deleted accounts.
+ created accounts, changed accounts and the uuid's of deleted accounts.
 
 
 
