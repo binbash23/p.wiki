@@ -604,6 +604,20 @@
 
 
 
+# generatepassword
+
+**SYNOPSIS**
+
+ generatepassword [LENGTH]
+
+**DESCRIPTION**
+
+ Generate a random password with LENGHT characters. When LENGTH is not set, a
+
+ 10 char password will be generated.
+
+
+
 # help
 
 **SYNOPSIS**
