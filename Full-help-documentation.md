@@ -434,11 +434,13 @@
 
 **DESCRIPTION**
 
- Delete account with UUID. You can also invalidate the account instead of
+ Delete account with UUID. If you do not know the UUID, use a SEARCHSTRING and
 
- deleting it. If you do not no the UUID, use a SEARCHSTRING and you will be
+ you will be offered possible accounts to delete.
 
- offered possible accounts to delete.
+ A deleted account can not be recovered! It is usually better to invalidate an
+
+ account.
 
 
 
@@ -929,6 +931,18 @@
  If you use redo ? you will see the current command history with the indices
 
  to choose from.
+
+
+
+# remove
+
+**SYNOPSIS**
+
+ remove \<UUID\>|\<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ The save as the delete command.
 
 
 
