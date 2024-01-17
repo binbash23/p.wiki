@@ -234,7 +234,7 @@
 
 **SYNOPSIS**
 
- changedropboxdbname
+ changedropboxdbname [\<UUID\>]
 
 **DESCRIPTION**
 
@@ -250,7 +250,7 @@
 
 **SYNOPSIS**
 
- changedropboxdbpassword
+ changedropboxdbpassword [\<UUID\>]
 
 **DESCRIPTION**
 
@@ -444,15 +444,15 @@
 
 
 
-# deletedropboxdatabase
+# deleteconnectordb
 
 **SYNOPSIS**
 
- deletedropboxdatabase
+ deleteconnectordb \<UUID\>
 
 **DESCRIPTION**
 
- Delete dropbox database file in the configured dropbox account.
+ Delete the database that is located in the connector account UUID.
 
 
 
@@ -465,38 +465,6 @@
 **DESCRIPTION**
 
  Delete orphaned account history entries.
-
-
-
-# deletesshdatabase
-
-**SYNOPSIS**
-
- deletesshdatabase [\<UUID\>]
-
-**DESCRIPTION**
-
- Delete database file in the ssh  remote folder with the same name as the
-
- database that is currently opened. If no UUID is given, the configuration
-
- table will be searched for the default ssh account.
-
-
-
-# deletewebdavdatabase
-
-**SYNOPSIS**
-
- deletewebdavdatabase [\<UUID\>]
-
-**DESCRIPTION**
-
- Delete database file in the webdav  remote folder with the same name as the
-
- database that is currently opened. If no UUID is given, the configuration
-
- table will be searched for the default webdav account.
 
 
 
@@ -708,15 +676,15 @@
 
 
 
-# listdropboxfiles
+# listconnectorfiles
 
 **SYNOPSIS**
 
- listdropboxfiles
+ listconnectorfiles UUID
 
 **DESCRIPTION**
 
- List all files in configured dropbox folder.
+ List all files in the connector account with UUID.
 
 
 
@@ -729,32 +697,6 @@
 **DESCRIPTION**
 
  List all invalidated accounts.
-
-
-
-# listsshfiles
-
-**SYNOPSIS**
-
- listsshfiles [UUID]
-
-**DESCRIPTION**
-
- List all files in ssh folder.
-
-
-
-# listwebdavfiles
-
-**SYNOPSIS**
-
- listwebdavfiles [UUID]
-
-**DESCRIPTION**
-
- List all files from the webdav account with UUID. If no is given, the default
-
- webdav UUID from the configuration table will be taken if exists.
 
 
 
@@ -792,11 +734,15 @@
 
 **SYNOPSIS**
 
- merge2dropbox
+ merge2dropbox [DROPBOX_ACCOUNT_UUID]
 
 **DESCRIPTION**
 
- Merge local database with dropbox database copy.
+ Merge local database with dropbox database copy. If DROPBOX_ACCOUNT_UUID is
+
+ not given, the configuration will be searched for the default dropbox account
+
+ uuid.
 
 
 
@@ -1100,41 +1046,33 @@
 
 
 
-# setdefaultmergetargetfile
+# setdropboxaccountuuid
 
 **SYNOPSIS**
 
- setdefaultmergetargetfile FILENAME
+ setdropboxaccountuuid \<UUID\>
 
 **DESCRIPTION**
 
- Set a default merge target file in the configuration table. This filename
+ Set the default dropbox account uuid in the configuration. Whenever you run
 
- will be used when merge2file is called without a target filename.
+ merge2dropbox, this UUID will be used as the default dropbox account.
 
 
 
-# setdropboxapplicationuuid
+# setfileaccountuuid
 
 **SYNOPSIS**
 
- setdropboxapplicationuuid \<UUID\>
+ setfileaccountuuid \<UUID\>
 
 **DESCRIPTION**
 
- Set the dropbox application account uuid in configuration.
+ Set a default account in the configuration table to connect to a file target.
 
+ This account will be used if the command merge2file is called without an
 
-
-# setdropboxtokenuuid
-
-**SYNOPSIS**
-
- setdropboxtokenuuid \<UUID\>
-
-**DESCRIPTION**
-
- Set the dropbox token account uuid in configuration.
+ account UUID.
 
 
 
