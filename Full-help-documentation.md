@@ -734,15 +734,31 @@
 
 **SYNOPSIS**
 
- merge2dropbox [DROPBOX_ACCOUNT_UUID]
+ merge2dropbox [\<UUID\>]
 
 **DESCRIPTION**
 
- Merge local database with dropbox database copy. If DROPBOX_ACCOUNT_UUID is
+ Merge local database with dropbox database copy. If UUID is not given, the
 
- not given, the configuration will be searched for the default dropbox account
+ configuration will be searched for the default dropbox account uuid. The
 
- uuid.
+ account has to have connector type = 'dropbox'.
+
+ Example account for a dropbox connector:
+
+ UUID            : 0266d735-87fe-49c1-b02c-c248e4e2caa0
+
+ Name            : \<FREE_TEXT\>
+
+ URL             : \<dropbox application key\>
+
+ Loginname       : \<dropbox application secret\>
+
+ Password        : \<dropbox refresh token\>
+
+ Type            : \<FREE_TEXT\>
+
+ Connectortype   : dropbox
 
 
 
@@ -750,15 +766,33 @@
 
 **SYNOPSIS**
 
- merge2file [\<FILENAME\>]
+ merge2file [\<UUID\>]
 
 **DESCRIPTION**
 
- Merge local database with another database identified by FILENAME. If
+ Merge local database with the default file connector database. If UUID is
 
- FILENAME is not given, the configuration table will be searched for a default
+ given the account with the UUID will be used to merge with. This account must
 
- merget target file. This can be set with: setdefaultmergetargetfile.
+ have the connector type = 'file'.This can be set with:
+
+ setdefaultmergetargetfile.
+
+ Example account for a file connector:
+
+ UUID            : 0266d735-87fe-49c1-b02c-c248e4e2caa0
+
+ Name            : \<FREE_TEXT\>
+
+ URL             : /home/bert/p/
+
+ Loginname       : \<FREE_TEXT\>
+
+ Password        : \<FREE_TEXT\>
+
+ Type            : \<FREE_TEXT\>
+
+ Connectortype   : file
 
 
 
@@ -780,7 +814,23 @@
 
  target. You can use the command 'setsshaccountuuid' to set the default ssh
 
- account UUID.
+ account UUID. The account has to have a connector type = 'ssh'.
+
+ Example account for a ssh connector:
+
+ UUID            : 0266d735-87fe-49c1-b02c-c248e4e2caa0
+
+ Name            : \<FREE_TEXT\>
+
+ URL             : \<hostname\>:/home/bert/p/
+
+ Loginname       : \<USERNAME\>
+
+ Password        : \<PASSWORD\>
+
+ Type            : \<FREE_TEXT\>
+
+ Connectortype   : ssh
 
 
 
@@ -802,7 +852,25 @@
 
  webdav target. You can use the command 'setwebdavaccountuuid' to set the
 
- default webdav account UUID.
+ default webdav account UUID. The account has to have connector type set to
+
+ 'webdav'.
+
+ Example account for a webdav connector:
+
+ UUID            : 0266d735-87fe-49c1-b02c-c248e4e2caa0
+
+ Name            : \<FREE_TEXT\>
+
+ URL             : https://\<hostname\>/p/
+
+ Loginname       : \<USERNAME\>
+
+ Password        : \<PASSWORD\>
+
+ Type            : \<FREE_TEXT\>
+
+ Connectortype   : webdav
 
 
 
@@ -826,7 +894,9 @@
 
  these values:
 
- file, ssh, webdav
+ file, ssh, webdav, dropbox depending on the kind of protocol that has to be
+
+ used to connect to the account.
 
 
 
