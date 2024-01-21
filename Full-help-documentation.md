@@ -514,7 +514,7 @@
 
 **SYNOPSIS**
 
- edit \<SEARCHSTRING\>\>
+ edit \<SEARCHSTRING\>
 
 **DESCRIPTION**
 
