@@ -230,6 +230,34 @@
 
 
 
+# changeconnectordbname
+
+**SYNOPSIS**
+
+ changeconnectordbname \<UUID\>|SEARCHSTRING
+
+**DESCRIPTION**
+
+ Change the database name for the database from the connector identified by
+
+ UUID or SEARCHSTRING.
+
+
+
+# changeconnectordbpassword
+
+**SYNOPSIS**
+
+ changeconnectordbpassword \<UUID\>|SEARCHSTRING
+
+**DESCRIPTION**
+
+ Change the database password for the database from the connector identified
+
+ by UUID or SEARCHSTRING.
+
+
+
 # changedropboxdbname
 
 **SYNOPSIS**
@@ -610,7 +638,7 @@
 
 **DESCRIPTION**
 
- Show help for all pshell commands in one line.
+ Show all help texts for all pshell commands.
 
 
 
@@ -1250,6 +1278,18 @@
 
 
 
+# showlatestmerge
+
+**SYNOPSIS**
+
+ showlatestmerge
+
+**DESCRIPTION**
+
+ Show the merge history detail for the latest merge event.
+
+
+
 # showlinks
 
 **SYNOPSIS**
@@ -1259,6 +1299,18 @@
 **DESCRIPTION**
 
  Show links to github homepage, binary downloads etc.
+
+
+
+# showmergedetail
+
+**SYNOPSIS**
+
+ showmergehistory UUID
+
+**DESCRIPTION**
+
+ Show the merge history detail for merge event with UUID.
 
 
 
