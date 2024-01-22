@@ -610,7 +610,7 @@
 
 **DESCRIPTION**
 
- Generate a random password with LENGHT characters. When LENGTH is not set, a
+ Generate a random password with LENGTH characters. When LENGTH is not set, a
 
  10 char password will be generated.
 
@@ -1306,7 +1306,7 @@
 
 **SYNOPSIS**
 
- showmergehistory UUID
+ showmergedetail UUID
 
 **DESCRIPTION**
 
@@ -1380,7 +1380,7 @@
 
  printing feature prints lots of queries a bit slower, which looks kinda cool
 
- :) But if you think it's anoying, disable it (created for ben).
+ :) But if you think it's annoying, disable it (created for ben).
 
 
 
@@ -1412,7 +1412,7 @@
 
  Execute COMMAND in database in native SQL language. The p database is fully
 
- accessable with sql commands.
+ accessible with sql commands.
 
 
 
@@ -1480,7 +1480,7 @@
 
 **DESCRIPTION**
 
- Update p program. This command will download the latest p exceutable from
+ Update p program. This command will download the latest p executable from
 
  git.
 
