@@ -176,11 +176,41 @@
 
 **SYNOPSIS**
 
- add
+ add [ACCOUNT_NAME]
 
 **DESCRIPTION**
 
  Add a new account.
+
+ Example:
+
+ UUID            : 51689195-4977-4c06-a19f-ac70823fbd4a
+
+ -\> The UUID is an unique identifier for the account
+
+ Name            : user@gmx.de GMX EMail Account
+
+ -\> Choose a name for the new account
+
+ URL             : gmx.de
+
+ -\> If there is an url where the account is located, add it here
+
+ Loginname       : user123@gmx.de
+
+ -\> The login name for the account
+
+ Password        : 123secret
+
+ -\> The password for the account
+
+ Type            : Emailaccount
+
+ -\> Choose a name for the type of this account
+
+ Connectortype   :
+
+ -\> If this is a connector account, put ssh/dropbox/file or webdav here
 
 
 
@@ -262,7 +292,7 @@
 
 **SYNOPSIS**
 
- changedropboxdbname [\<UUID\>]
+ changedropboxdbname [\<UUID\>|\<SEARCHSTRING\>]
 
 **DESCRIPTION**
 
@@ -278,7 +308,7 @@
 
 **SYNOPSIS**
 
- changedropboxdbpassword [\<UUID\>]
+ changedropboxdbpassword [\<UUID\>|\<SEARCHSTRING\>]
 
 **DESCRIPTION**
 
@@ -314,7 +344,7 @@
 
 **SYNOPSIS**
 
- changesshdbname [\<UUID\>]
+ changesshdbname [\<UUID\>|\<SEARCHSTRING\>]
 
 **DESCRIPTION**
 
@@ -334,7 +364,7 @@
 
 **SYNOPSIS**
 
- changesshdbpassword [\<UUID\>]
+ changesshdbpassword [\<UUID\>|\<SEARCHSTRING\>]
 
 **DESCRIPTION**
 
@@ -356,7 +386,7 @@
 
 **SYNOPSIS**
 
- changewebdavdbname [\<UUID\>]
+ changewebdavdbname [\<UUID\>|\<SEARCHSTRING\>]
 
 **DESCRIPTION**
 
@@ -376,7 +406,7 @@
 
 **SYNOPSIS**
 
- changewebdavdbpassword [\<UUID\>]
+ changewebdavdbpassword [\<UUID\>|\<SEARCHSTRING\>]
 
 **DESCRIPTION**
 
@@ -422,7 +452,7 @@
 
 **SYNOPSIS**
 
- copypassword \<UUID\>
+ copypassword \<UUID\>|\<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -476,11 +506,13 @@
 
 **SYNOPSIS**
 
- deleteconnectordb \<UUID\>
+ deleteconnectordb \<UUID\>|\<SEARCHSTRING\>
 
 **DESCRIPTION**
 
- Delete the database that is located in the connector account UUID.
+ Delete the database that is located in the connector account identified by
+
+ UUID or SEARCHSTRING.
 
 
 
@@ -708,11 +740,11 @@
 
 **SYNOPSIS**
 
- listconnectorfiles UUID
+ listconnectorfiles \<UUID\>|\<SEARCHSTRING\>
 
 **DESCRIPTION**
 
- List all files in the connector account with UUID.
+ List all files in the connector account with \<UUID\>.
 
 
 
@@ -762,7 +794,7 @@
 
 **SYNOPSIS**
 
- merge2dropbox [\<UUID\>]
+ merge2dropbox [\<UUID\>|\<SEARCHSTRING\>]
 
 **DESCRIPTION**
 
@@ -794,7 +826,7 @@
 
 **SYNOPSIS**
 
- merge2file [\<UUID\>]
+ merge2file [\<UUID\>|\<SEARCHSTRING\>]
 
 **DESCRIPTION**
 
@@ -828,7 +860,7 @@
 
 **SYNOPSIS**
 
- merge2ssh [\<UUID\>]
+ merge2ssh [\<UUID\>|\<SEARCHSTRING\>]
 
 **DESCRIPTION**
 
@@ -866,7 +898,7 @@
 
 **SYNOPSIS**
 
- merge2webdav [\<UUID\>]
+ merge2webdav [\<UUID\>|\<SEARCHSTRING\>]
 
 **DESCRIPTION**
 
@@ -906,7 +938,7 @@
 
 **SYNOPSIS**
 
- mergewith \<UUID\>|SEARCHSTRING
+ mergewith \<UUID\>|\<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -1162,7 +1194,7 @@
 
 **SYNOPSIS**
 
- setfileaccountuuid \<UUID\>
+ setfileaccountuuid \<UUID\>|\<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -1178,7 +1210,7 @@
 
 **SYNOPSIS**
 
- setsshaccountuuid \<UUID\>
+ setsshaccountuuid \<UUID\>|\<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -1194,7 +1226,7 @@
 
 **SYNOPSIS**
 
- setwebdavaccountuuid \<UUID\>
+ setwebdavaccountuuid \<UUID\>|\<SEARCHSTRING\>
 
 **DESCRIPTION**
 
@@ -1244,11 +1276,11 @@
 
 **DESCRIPTION**
 
- Show change history of account with UUID. If you do not know the uuid, use a
+ Show change history of account with \<UUID\>. If you do not know the uuid, use
 
- SEARCHSTRING and you can choose from possible existing accounts which include
+ a \<SEARCHSTRING\> and you can choose from possible existing accounts which
 
- your SEARCHSTRING.
+ include your \<SEARCHSTRING\>.
 
 
 
@@ -1306,7 +1338,7 @@
 
 **SYNOPSIS**
 
- showmergedetail UUID
+ showmergedetail \<UUID\>
 
 **DESCRIPTION**
 
@@ -1396,9 +1428,9 @@
 
  on, the password will be read hidden so that none can gather it from your
 
- screen. If you do not no the UUID, use a SEARCHSTRING and you will be offered
+ screen. If you do not no the \<UUID\>, use a \<SEARCHSTRING\> and you will be
 
- possible accounts the change the password for.
+ offered possible accounts the change the password for.
 
 
 
