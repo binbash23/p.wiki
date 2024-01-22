@@ -8,11 +8,15 @@ p will connect to your dropbox account and store a copy of your encrypted passwo
 
 To enable the dropbox connection you have to do some strange stuff.
 
-#1 Create an application in your dropbox account and get the application_key and application_secret If you have done this, you need to save the application_key (as loginname) and application_secret (as password) in the p database and set the account uuid into the p configuration (-z option from p).
+#1 Create an application in your dropbox account and get the application_key and application_secret. You also have to generate the so called "application access code" in your dropbox account.
 
-#2 Generate and retrieve your application access code
+#2 If you have done this, you need to create a new account in the p database, name it i.e. "Dropbox" and save the application_key as the "url" and application_secret as "loginame" and the "application access code" as the "password". The filed "type" can be filled with anything, but the field "connector type" must be filled with "dropbox". 
 
-#3 Generate and retrieve the refresh access token for accessing your dropbox account from p If you have done this, you need to save the refresh_access_token in the p database and set the account uuid into the p configuration (-y option from p).
+#3 Now you can use the command "mergewith UUID" to sync your password database into your dropbox account. Where UUID is the UUID of the account which you have just created and filled with the key/secret/access stuff in step #2.
+
+To set the fresh created dropbox account as the default merge target, you might want to execute "setdropboxaccount UUID". This inserts the UUID of the new account into the database configuration as the default merge target and you can then execute "merge2dropbox" and this dropbox target will be used.
+
+
 
 NOTE:
 
@@ -24,6 +28,3 @@ and follow the instructions.
 
 This.is.crazy. Yes. But if you have done all this stuff, you have a cloud enabled password manager...
 
-Now you can synchronize your local password database with your database copy in dropbox with:
-
-p.exe -Y
