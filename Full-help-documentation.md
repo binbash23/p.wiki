@@ -516,6 +516,18 @@
 
 
 
+# deletemergehistory
+
+**SYNOPSIS**
+
+ deletemergehistory
+
+**DESCRIPTION**
+
+ Delete all information about old merge events.
+
+
+
 # deleteorphanedaccounthistoryentries
 
 **SYNOPSIS**
