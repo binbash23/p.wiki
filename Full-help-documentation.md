@@ -568,6 +568,42 @@
 
 
 
+# executeonstart
+
+**SYNOPSIS**
+
+ executeonstart [\<COMMAND\>]
+
+**DESCRIPTION**
+
+ You can set a command to be executed when the pshell starts. Executing this
+
+ command without an argument shows the current command which is configured to
+
+ be executed on start.
+
+ To unset the startup command run 'executeonstart -'.
+
+
+
+# executeonstop
+
+**SYNOPSIS**
+
+ executeonstop [\<COMMAND\>]
+
+**DESCRIPTION**
+
+ You can set a command to be executed when the pshell exits. Executing this
+
+ command without an argument shows the current command which is configured to
+
+ be executed on exiting.
+
+ To unset the startup command run 'executeonstop -'.
+
+
+
 # exit
 
 **SYNOPSIS**
