@@ -584,6 +584,12 @@
 
  To unset the startup command run 'executeonstart -'.
 
+ To see the current configuration run 'showconfig'.
+
+ Example: run merge command on start:
+
+ executeonstart merge2webdav
+
 
 
 # executeonstop
@@ -601,6 +607,12 @@
  be executed on exiting.
 
  To unset the startup command run 'executeonstop -'.
+
+ To see the current configuration run 'showconfig'.
+
+ Example run merge command on stop:
+
+ executeonstop merge2webdav
 
 
 
