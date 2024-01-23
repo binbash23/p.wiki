@@ -586,9 +586,9 @@
 
  To see the current configuration run 'showconfig'.
 
- Example: run merge command on start:
+ Example: run 2 merge command on start:
 
- executeonstart merge2webdav
+ executeonstart merge2webdav;merge2file
 
 
 
@@ -610,9 +610,9 @@
 
  To see the current configuration run 'showconfig'.
 
- Example run merge command on stop:
+ Example run 2 merge commands on stop:
 
- executeonstop merge2webdav
+ executeonstop merge2webdav;merge2file
 
 
 
