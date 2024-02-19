@@ -86,13 +86,13 @@
 
 **SYNOPSIS**
 
- alias [0-9 [\<COMMAND\>]]
+ alias [0-99 [\<COMMAND\>]]
 
 **DESCRIPTION**
 
  Show or set an alias. An alias is like a programmable command. Possible alias
 
- names are the numbers from 0 to 9.
+ names are the numbers from 0 to 99.
 
  To set the command 'sc email' on the alias 1 you have to type: 'alias 1 sc
 
