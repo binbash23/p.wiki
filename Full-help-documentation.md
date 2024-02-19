@@ -40,138 +40,6 @@
 
 
 
-# 0
-
-**SYNOPSIS**
-
- 0
-
-**DESCRIPTION**
-
- Alias. This alias can be set with the alias command.
-
-
-
-# 1
-
-**SYNOPSIS**
-
- 1
-
-**DESCRIPTION**
-
- Alias. This alias can be set with the alias command.
-
-
-
-# 10
-
-**SYNOPSIS**
-
- 10
-
-**DESCRIPTION**
-
- Alias. This alias can be set with the alias command.
-
-
-
-# 2
-
-**SYNOPSIS**
-
- 2
-
-**DESCRIPTION**
-
- Alias. This alias can be set with the alias command.
-
-
-
-# 3
-
-**SYNOPSIS**
-
- 3
-
-**DESCRIPTION**
-
- Alias. This alias can be set with the alias command.
-
-
-
-# 4
-
-**SYNOPSIS**
-
- 4
-
-**DESCRIPTION**
-
- Alias. This alias can be set with the alias command.
-
-
-
-# 5
-
-**SYNOPSIS**
-
- 5
-
-**DESCRIPTION**
-
- Alias. This alias can be set with the alias command.
-
-
-
-# 6
-
-**SYNOPSIS**
-
- 6
-
-**DESCRIPTION**
-
- Alias. This alias can be set with the alias command.
-
-
-
-# 7
-
-**SYNOPSIS**
-
- 7
-
-**DESCRIPTION**
-
- Alias. This alias can be set with the alias command.
-
-
-
-# 8
-
-**SYNOPSIS**
-
- 8
-
-**DESCRIPTION**
-
- Alias. This alias can be set with the alias command.
-
-
-
-# 9
-
-**SYNOPSIS**
-
- 9
-
-**DESCRIPTION**
-
- Alias. This alias can be set with the alias command.
-
-
-
 # add
 
 **SYNOPSIS**
@@ -1341,6 +1209,18 @@
  a \<SEARCHSTRING\> and you can choose from possible existing accounts which
 
  include your \<SEARCHSTRING\>.
+
+
+
+# showallmergehistorydetails
+
+**SYNOPSIS**
+
+ showallmergehistorydetails
+
+**DESCRIPTION**
+
+ Show the history details of all database merge events.
 
 
 
