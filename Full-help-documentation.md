@@ -576,6 +576,18 @@
 
 
 
+# gp
+
+**SYNOPSIS**
+
+ gp [LENGTH]
+
+**DESCRIPTION**
+
+ Alias for the command generatepassword.
+
+
+
 # help
 
 **SYNOPSIS**
