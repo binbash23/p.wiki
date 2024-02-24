@@ -496,6 +496,20 @@
 
 
 
+# export2csv
+
+**SYNOPSIS**
+
+ export2csv [\<SEARCHSTRING\>]
+
+**DESCRIPTION**
+
+ Export accounts to an unencrypted csv file. If you add a \<SEARCHSTRING\> you
+
+ can restrict the accounts to export to accounts that match this string.
+
+
+
 # forgetaccounthistory
 
 **SYNOPSIS**
@@ -711,6 +725,54 @@
  Lock pshell console. You will need to enter the password to unlock the pshell
 
  again
+
+
+
+# m2d
+
+**SYNOPSIS**
+
+ m2d [\<UUID\>|\<SERACHSTRING\>]
+
+**DESCRIPTION**
+
+ Alias for merge2dropbox.
+
+
+
+# m2f
+
+**SYNOPSIS**
+
+ m2f [\<UUID\>|\<SERACHSTRING\>]
+
+**DESCRIPTION**
+
+ Alias for merge2file.
+
+
+
+# m2s
+
+**SYNOPSIS**
+
+ m2s [\<UUID\>|\<SERACHSTRING\>]
+
+**DESCRIPTION**
+
+ Alias for merge2ssh.
+
+
+
+# m2w
+
+**SYNOPSIS**
+
+ m2w [\<UUID\>|\<SERACHSTRING\>]
+
+**DESCRIPTION**
+
+ Alias for merge2webdav.
 
 
 
@@ -1036,6 +1098,18 @@
 
 
 
+# sco
+
+**SYNOPSIS**
+
+ sco
+
+**DESCRIPTION**
+
+ ALias for showconfig
+
+
+
 # scu
 
 **SYNOPSIS**
@@ -1349,6 +1423,18 @@
  compared to the latest known merge database.
 
  With no arguments, the current status will be shown.
+
+
+
+# slm
+
+**SYNOPSIS**
+
+ slm
+
+**DESCRIPTION**
+
+ Alias for showlatestmerge.
 
 
 
