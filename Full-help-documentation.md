@@ -600,6 +600,8 @@
 
  Alias for the command generatepassword.
 
+ Use 'help gp' for more info.
+
 
 
 # help
@@ -653,6 +655,20 @@
 **DESCRIPTION**
 
  Show idletime in seconds after last command.
+
+
+
+# importcsv
+
+**SYNOPSIS**
+
+ importcsv [\<CSV_FILENAME\>]
+
+**DESCRIPTION**
+
+ Import a csv file with accounts. If \<CSV_FILENAME\> is not given, p will try
+
+ to use the default filename: 'import.csv'.
 
 
 
@@ -738,6 +754,8 @@
 
  Alias for merge2dropbox.
 
+ Use 'help m2d' for more info.
+
 
 
 # m2f
@@ -749,6 +767,8 @@
 **DESCRIPTION**
 
  Alias for merge2file.
+
+ Use 'help m2f' for more info.
 
 
 
@@ -762,6 +782,8 @@
 
  Alias for merge2ssh.
 
+ Use 'help m2s' for more info.
+
 
 
 # m2w
@@ -773,6 +795,8 @@
 **DESCRIPTION**
 
  Alias for merge2webdav.
+
+ Use 'help msw' for more info.
 
 
 
@@ -1038,6 +1062,20 @@
 
 
 
+# sam
+
+**SYNOPSIS**
+
+ sam
+
+**DESCRIPTION**
+
+ Alias for showallmergehistorydetails.
+
+ Use 'help showallmergehistorydetails' for more info.
+
+
+
 # sc
 
 **SYNOPSIS**
@@ -1106,7 +1144,9 @@
 
 **DESCRIPTION**
 
- ALias for showconfig
+ Alias for showconfig.
+
+ Use 'help sco' for more info.
 
 
 
@@ -1160,7 +1200,7 @@
 
 **DESCRIPTION**
 
- Search for SEARCHSTRING in all help texts.
+ Search for SEARCHSTRING in all help descriptions.
 
 
 
@@ -1279,6 +1319,8 @@
 **DESCRIPTION**
 
  Alias for searchhelp.
+
+ Use 'help she' for more info.
 
 
 
@@ -1426,6 +1468,20 @@
 
 
 
+# shv
+
+**SYNOPSIS**
+
+ shv \<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ Alias for searchhelpverbose.
+
+ Use 'help shv' for more info.
+
+
+
 # slm
 
 **SYNOPSIS**
@@ -1435,6 +1491,8 @@
 **DESCRIPTION**
 
  Alias for showlatestmerge.
+
+ Use 'help slm' for more info.
 
 
 
@@ -1451,6 +1509,20 @@
  printing feature prints lots of queries a bit slower, which looks kinda cool
 
  :) But if you think it's annoying, disable it (created for ben).
+
+
+
+# smh
+
+**SYNOPSIS**
+
+ smh
+
+**DESCRIPTION**
+
+ Alias for showmergehistory.
+
+ Use 'help showmergehistory' for more info.
 
 
 
@@ -1494,7 +1566,7 @@
 
 **DESCRIPTION**
 
- Search for SEARCHSTRING in the type field of all accounts
+ Search for SEARCHSTRING in the type field of all accounts.
 
 
 
