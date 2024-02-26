@@ -3,8 +3,8 @@ If you have already some accounts then you can create a csv file with them and i
 First create a csv file with content like this:
 ```
 "UUID";"Name";"URL";"Loginname";"Password";"Type";"Connectortype"
-"";"test";"dsaf";" fd";"dsf adadsf ads f";"Web";"ssh"
-"";"test2";"url";"loggo";"";"Web";""
+"";"name1";"url1";"login1";"password1";"type1";""
+"";"name2";"url2";"login2";"password2";"type2";""
 ```
 The first line is the header line.
 
