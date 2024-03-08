@@ -990,15 +990,21 @@
 
 **SYNOPSIS**
 
- opendatabase \<DATABASE_FILENAME\>
+ opendatabase [\<DATABASE_FILENAME\>]
 
 **DESCRIPTION**
 
  Try to open a p database file with the name DATABASE_FILENAME. If the
 
- database does not exist, a new one with the filename will be created.
+ database does not exist, a new one with the filename will be created. If you
 
- With this command you can switch between multiple p databases.
+ use the command without a database filename and there are multiple database
+
+ files in the current directory, you will be asked to choose one from the
+
+ list.
+
+ With this command you can switch between multiple named p databases.
 
 
 
