@@ -1,3 +1,12 @@
+
+Before you create a new account, you want to generate a random password with the [generatepassword](https://github.com/binbash23/p/wiki/Full-help-documentation#generatepassword) command. In this example I will generate a new password with 25 chars:
+
+```
+[p.db] pshell> generatepassword 25
+Password: JJE@>|<O:lJR?&'16D1.#R?,*
+```
+I will use it as the password for the new account that I will enter now.
+
 To create a new account in the password database, use the [add](https://github.com/binbash23/p/wiki/Full-help-documentation#add) command:
 
 ```
@@ -21,3 +30,5 @@ Type            : Emailaccount                         - Choose a name for the t
 Connectortype   :                                      - If this is a connector account, put ssh/dropbox/file or webdav here
 
 ```
+
+You can [edit](https://github.com/binbash23/p/wiki/Full-help-documentation#edit) the account later. If you want to remove the account, you can [invalidate](https://github.com/binbash23/p/wiki/Full-help-documentation#invalidate) it or [delete](https://github.com/binbash23/p/wiki/Full-help-documentation#delete) it permanently.
