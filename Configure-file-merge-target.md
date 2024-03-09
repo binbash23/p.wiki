@@ -32,8 +32,8 @@ Now this account is the default file target and will be used when you execute:
 ```
 merge2file
 ```
-Use the status command to view the default merge targets that are currently configured in your database.
+Use the showconfig command to view the default merge targets that are currently configured in your database.
 
 ```
-status
+showconfig
 ```
