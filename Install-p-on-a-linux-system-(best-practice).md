@@ -14,6 +14,11 @@ Download the p binary from github into the ~/bin folder:
 ```
 wget https://github.com/binbash23/p/raw/master/dist/linux/p
 ```
+Make it executeable:
+```
+chmod +x ./p
+```
+
 Make sure that the ~/bin folder is in the PATH environment. If not, put this line in your .bashrc file:
 ```
 export PATH=$PATH:~/bin
