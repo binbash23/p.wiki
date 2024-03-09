@@ -9,7 +9,7 @@ mkdir ~/bin
 cd ~/bin
 ```
 
-and download the p binary from github:
+Download the p binary from github into the ~/bin folder:
 
 ```
 wget https://github.com/binbash23/p/raw/master/dist/linux/p
@@ -18,11 +18,11 @@ Make sure that the ~/bin folder is in the PATH environment. If not, put this lin
 ```
 export PATH=$PATH:~/bin
 ```
-Now create a folder where the password database should be saved:
+Now create a working directory for the p program. The p database(s) will be saved there:
 ```
 mkdir ~/p
 ```
-For easy usage also put this line into the .bashrc file. 
+For easy usage also put this line into the .bashrc file:
 
 ```
 alias p='cd ~/p/ && ~/bin/p'
