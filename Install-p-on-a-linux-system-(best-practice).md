@@ -1,6 +1,8 @@
 # Download p binary
 
-First goto you bin folder (and eventually create it if it does not exist):
+Download the p binary to your ~/bin folder.
+
+If it does not exist, create it:
 
 ```
 mkdir ~/bin
