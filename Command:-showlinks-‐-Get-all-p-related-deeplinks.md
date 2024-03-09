@@ -1,4 +1,4 @@
-You might use the command showlinks to get all useful p related deeplinks:
+You might use the command [showlinks](https://github.com/binbash23/p/wiki/Full-help-documentation#showlinks) to get all useful p related deeplinks:
 ```
 [deeplap] pshell> showlinks
 p github home            : https://github.com/binbash23/p
