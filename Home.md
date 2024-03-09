@@ -46,7 +46,7 @@ forgetdeletedaccounts
 
 You can always shorten the commands by typing the first distinct characters instead of typing the whole command. Also lots of long commands have a shorter version like "/" is the short version of "search".
 
-You can also make use of the alias command which enables you to create your own command short cuts. 
+You can also make use of the [alias](https://github.com/binbash23/p/wiki/Full-help-documentation#alias) command which enables you to create your own command short cuts. 
 
 Example: if you want to put the command "status" on the shortcut "0":
 
