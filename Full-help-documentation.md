@@ -592,7 +592,9 @@
 
  Generate a random password with LENGTH characters. When LENGTH is not set, a
 
- 10 char password will be generated.
+ 20 char password will be generated. You can also use the shortcut for this
+
+ command: gp.
 
 
 
@@ -1271,6 +1273,24 @@
  This account will be used if the command merge2file is called without an
 
  account UUID.
+
+
+
+# setpassword
+
+**SYNOPSIS**
+
+ setpassword \<UUID\>|\<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ Set password for account with UUID or SEARCHSTRING. If shadow passwords is
+
+ on, the password will be read hidden so that none can gather it from your
+
+ screen. If you do not no the \<UUID\>, use a \<SEARCHSTRING\> and you will be
+
+ offered possible accounts the change the password for.
 
 
 
