@@ -1,4 +1,16 @@
 To create a new account in the password database, use the add command:
+
+```
+[p.db] pshell> add My new account
+Add account
+UUID          : d2eef200-94bd-4345-86b3-826bcb376e23
+Name          : My new account
+URL           : 
+...
+```
+
+Now you can fill the account attributes:
+
 ```
 UUID            : 51689195-4977-4c06-a19f-ac70823fbd4a - The UUID is an unique identifier for the account
 Name            : user@gmx.de GMX EMail Account        - Choose a name for the new account
