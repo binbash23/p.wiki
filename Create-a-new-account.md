@@ -1,4 +1,4 @@
-To create a new account in the password database, use the add command:
+To create a new account in the password database, use the [add](https://github.com/binbash23/p/wiki/Full-help-documentation#add) command:
 
 ```
 [p.db] pshell> add My new account
