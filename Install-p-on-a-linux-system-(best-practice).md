@@ -20,11 +20,15 @@ Now create a folder where the password database should be saved:
 ```
 mkdir ~/p
 ```
-For easy use also put this line into the .bashrc file. This ensures that no matter in which directory you are, p will use the p.db file in your ~/p folder:
+For easy usage also put this line into the .bashrc file. 
+
 ```
-export P_DATABASE="/home/<your username>/p/p.db"
+alias p='cd ~/p/ && ~/bin/p'
 ```
-That is all. You can start a new shell or source the .bashrc like this to set all the environment variables:
+That is all. 
+
+Source the modified .bashrc:
+
 ```
 . ~/.bashrc
 ```
@@ -32,4 +36,4 @@ Now you can use p from any directory. Just type p:
 ```
 p
 ```
-and the password manager will start using the database: **~/p/p.db**
+and the password manager will start.
