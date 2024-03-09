@@ -5,7 +5,7 @@ Before you create a new account, you want to generate a random password with the
 [p.db] pshell> generatepassword 25
 Password: JJE@>|<O:lJR?&'16D1.#R?,*
 ```
-I will use it as the password for the new account that I will enter now.
+I will use it as the password for the new account that I will enter now. You can mark the generated password and paste it later.
 
 To create a new account in the password database, use the [add](https://github.com/binbash23/p/wiki/Full-help-documentation#add) command:
 
