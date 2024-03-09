@@ -10,7 +10,7 @@ Please wait, this can take a while...
  49% [...................................                                     ] 10993664 / 22029736
 ```
 
-Anyway ypou can also download the binary by yourself. To get a list of any usefull link, you can use the "showlinks" command:
+Anyway you can also download the binary by yourself. To get a list of any usefull link, you can use the "showlinks" command:
 
 ```
 [p.db] pshell> showlinks
