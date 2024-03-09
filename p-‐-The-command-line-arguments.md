@@ -69,3 +69,14 @@ Options:
     -X NEW_ACCOUNT_UUID, --UUID=NEW_ACCOUNT_UUID
                         Set uuid for new account (optional)
 ```
+
+If you want to use p in scripts, it is also possible to execute pshell commands. To do this, use the -Q option. 
+
+Example:
+
+Let's say your have a p database "p.db" and the password is "ptest" and you want to list all accounts and then exit p automatically:
+
+```
+> ./p -p "ptest" -Q "list;exit"
+```
+You set the database password with the "-p" option and a list of pshell commands seperated by ";" with the "-Q" option.
