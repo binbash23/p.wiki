@@ -8,7 +8,7 @@ You might want to start by installing p on your system.
 ## Help
 There is a full [documentation](https://github.com/binbash23/p/wiki/Full-help-documentation) of all commands that the pshell offers.
 
-You can see the help for any command with executing "help" plus the name of the command. To see the help for the command "she" type:
+You can see the help for any command with executing "help" plus the name of the command. To see the [help](https://github.com/binbash23/p/wiki/Full-help-documentation#help) for the command [she](https://github.com/binbash23/p/wiki/Full-help-documentation#she) type:
 
 ```
 [mary.db] pshell> help she
@@ -53,4 +53,4 @@ Example: if you want to put the command "status" on the shortcut "0":
 ```
 alias 0 status
 ```
-Then the command "status" will be executed when you type "0". For more info type "help alias".
+Then the command [status](https://github.com/binbash23/p/wiki/Full-help-documentation#status) will be executed when you type "0". For more info type "help alias".
