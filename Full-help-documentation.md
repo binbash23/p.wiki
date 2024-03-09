@@ -404,7 +404,11 @@
 
 **DESCRIPTION**
 
- Delete orphaned account history entries.
+ Delete orphaned account history entries. When you delete an account which has
+
+ already some old versions, these will be orphaned and can be deleted also
+
+ with this command.
 
 
 
@@ -418,7 +422,9 @@
 
  Duplicate account with UUID into a new account. You can also use a
 
- SEARCHSTRING to identify the account to be duplicated.
+ SEARCHSTRING to identify the account to be duplicated. After you have
+
+ duplicated the account you can edit it with the edit command.
 
 
 
@@ -638,11 +644,13 @@
 
 **DESCRIPTION**
 
- Show history of all user inputs in the the pshell.
+ Show the pshell command history.
 
  If MAX_ENTRIES is set, only the latest MAX_ENTRIES of the command history
 
  will be displayed.
+
+ To disable the command history, you can use the command 'maxhistorysize 0'
 
 
 
