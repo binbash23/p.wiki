@@ -13,7 +13,7 @@ Name            : webdav connector
 URL             : https://webdav_hoster.com/p
 Loginname       : peter
 Password        : ***
-Type            : Cloud
+Type            : Connector
 Connectortype   : webdav
 
 Found 1 result.
