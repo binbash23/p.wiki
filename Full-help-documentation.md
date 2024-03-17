@@ -412,6 +412,18 @@
 
 
 
+# downloadfrom
+
+**SYNOPSIS**
+
+ downloadfrom \<UUID\>|\<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ Download a file from a connector.
+
+
+
 # duplicate
 
 **SYNOPSIS**
@@ -993,6 +1005,20 @@
  file, ssh, webdav, dropbox depending on the kind of protocol that has to be
 
  used to connect to the account.
+
+
+
+# mw
+
+**SYNOPSIS**
+
+ mw \<UUID\>|\<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ Alias for mergewith.
+
+ Use 'help mergewith' for more info.
 
 
 
