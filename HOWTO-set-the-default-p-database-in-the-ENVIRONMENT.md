@@ -11,3 +11,5 @@ export P_DATABASE='/home/peter/p/my_private_database.db'
 ```
 
 When you start p, it will try to open the database file "/home/peter/p/my_private_database.db"
+
+Note: The -D commandline option has priority if it is set together with the environment variable P_DATABASE.
