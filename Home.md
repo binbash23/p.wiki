@@ -21,7 +21,7 @@ SYNOPSIS
 
 DESCRIPTION
  Alias for searchhelp.
- Use 'help she' for more info.
+ Use 'help searchhelp' for more info.
 
 [mary.db] pshell>
 ```
