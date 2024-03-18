@@ -620,7 +620,7 @@
 
  Alias for the command generatepassword.
 
- Use 'help gp' for more info.
+ Use 'help generatepassword' for more info.
 
 
 
@@ -776,7 +776,7 @@
 
  Alias for merge2dropbox.
 
- Use 'help m2d' for more info.
+ Use 'help merge2dropbox' for more info.
 
 
 
@@ -790,7 +790,7 @@
 
  Alias for merge2file.
 
- Use 'help m2f' for more info.
+ Use 'help merge2file' for more info.
 
 
 
@@ -804,7 +804,7 @@
 
  Alias for merge2ssh.
 
- Use 'help m2s' for more info.
+ Use 'help merge2ssh' for more info.
 
 
 
@@ -818,7 +818,7 @@
 
  Alias for merge2webdav.
 
- Use 'help msw' for more info.
+ Use 'help merge2webdav' for more info.
 
 
 
@@ -1188,7 +1188,7 @@
 
  Alias for showconfig.
 
- Use 'help sco' for more info.
+ Use 'help showconfig' for more info.
 
 
 
@@ -1380,7 +1380,7 @@
 
  Alias for searchhelp.
 
- Use 'help she' for more info.
+ Use 'help searchhelp' for more info.
 
 
 
@@ -1538,7 +1538,7 @@
 
  Alias for searchhelpverbose.
 
- Use 'help shv' for more info.
+ Use 'help searchhelpverbose' for more info.
 
 
 
@@ -1552,7 +1552,7 @@
 
  Alias for showlatestmerge.
 
- Use 'help slm' for more info.
+ Use 'help showlatestmerge' for more info.
 
 
 
