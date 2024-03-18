@@ -292,6 +292,18 @@
 
 
 
+# check4update
+
+**SYNOPSIS**
+
+ check4update
+
+**DESCRIPTION**
+
+ Check on github for a newer version of p
+
+
+
 # clear
 
 **SYNOPSIS**
