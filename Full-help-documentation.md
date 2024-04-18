@@ -1116,6 +1116,20 @@
 
 
 
+# sah
+
+**SYNOPSIS**
+
+ sah
+
+**DESCRIPTION**
+
+ Alias for showaccounthistory.
+
+ Use 'help showaccounthistory' for more info.
+
+
+
 # sam
 
 **SYNOPSIS**
