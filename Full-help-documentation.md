@@ -752,6 +752,18 @@
 
 
 
+# listconnectors
+
+**SYNOPSIS**
+
+ listconnectors
+
+**DESCRIPTION**
+
+ List all connector accounts ordered by the last change date.
+
+
+
 # listinvalidated
 
 **SYNOPSIS**
@@ -1248,6 +1260,20 @@
 
 
 
+# searchconnector
+
+**SYNOPSIS**
+
+ searchconnector \<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ Search for SEARCHSTRING in all connector account columns. A connector account
+
+ is an account with the column connectortype filled with a value.
+
+
+
 # searchhelp
 
 **SYNOPSIS**
@@ -1595,6 +1621,20 @@
  printing feature prints lots of queries a bit slower, which looks kinda cool
 
  :) But if you think it's annoying, disable it (created for ben).
+
+
+
+# smd
+
+**SYNOPSIS**
+
+ smd
+
+**DESCRIPTION**
+
+ Alias for showmergedetail.
+
+ Use 'help showmergedetail' for more info.
 
 
 
