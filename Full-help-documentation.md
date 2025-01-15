@@ -82,6 +82,28 @@
 
 
 
+# addconnection
+
+**SYNOPSIS**
+
+ !addconnection \<SSID\>
+
+**DESCRIPTION**
+
+ Shell command for p which is installed in a razpass environment.
+
+ With !addconnection you can announce a wifi network to the razpass.
+
+ Razpass will then log into this network prior to starting the
+
+ razpass Hotspot wifi network. You have to quote the SSID with single ticks.
+
+ Example:
+
+ [razpass] pshell\> !addconnection 'Fritz Box 7299'
+
+
+
 # alias
 
 **SYNOPSIS**
@@ -336,7 +358,7 @@
 
 **DESCRIPTION**
 
- Copy password from UUID to the clipboard.
+ Copy password from UUID/searchstring to the clipboard.
 
 
 
@@ -379,6 +401,26 @@
  A deleted account can not be recovered! It is usually better to invalidate an
 
  account.
+
+
+
+# deleteconnection
+
+**SYNOPSIS**
+
+ !deleteconnection \<SSID\>
+
+**DESCRIPTION**
+
+ Shell command for p which is installed in a razpass environment.
+
+ With !deleteconnection you can remove a wifi connection from the razpasss
+
+ device.
+
+ Example:
+
+ [razpass] pshell\> !deleteconnection 'Fritz Box 7299'
 
 
 
@@ -622,6 +664,18 @@
 
 
 
+# get
+
+**SYNOPSIS**
+
+ get \<UUID\>|\<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ Copy password from UUID/searchstring to the clipboard.
+
+
+
 # gp
 
 **SYNOPSIS**
@@ -633,6 +687,24 @@
  Alias for the command generatepassword.
 
  Use 'help generatepassword' for more info.
+
+
+
+# halt
+
+**SYNOPSIS**
+
+ !halt
+
+**DESCRIPTION**
+
+ Shell command for p which is installed in a razpass environment.
+
+ With !halt you stop the razpass device. It will shutdown.
+
+ Example:
+
+ [razpass] pshell\> !halt
 
 
 
@@ -1068,6 +1140,26 @@
 
 
 
+# passwd
+
+**SYNOPSIS**
+
+ !passwd
+
+**DESCRIPTION**
+
+ Shell command for p which is installed in a razpass environment.
+
+ With !passwd command you can change the password of the 'p' user of your
+
+ razpass device.
+
+ Example:
+
+ [razpass] pshell\> !passwd
+
+
+
 # quit
 
 **SYNOPSIS**
@@ -1077,6 +1169,46 @@
 **DESCRIPTION**
 
  Quit pshell.
+
+
+
+# razpass_update
+
+**SYNOPSIS**
+
+ !razpass_update
+
+**DESCRIPTION**
+
+ Shell command for p which is installed in a razpass environment.
+
+ With this command you can update the razpass scripts from github to the
+
+ latest version.
+
+ Example:
+
+ [razpass] pshell\> !razpass_update
+
+
+
+# reboot
+
+**SYNOPSIS**
+
+ !reboot
+
+**DESCRIPTION**
+
+ Shell command for p which is installed in a razpass environment.
+
+ With !reboot you restart the razpass device. It will shutdown and start up
+
+ again.
+
+ Example:
+
+ [razpass] pshell\> !reboot
 
 
 
@@ -1193,6 +1325,26 @@
  Note: Linux users need to install pyperclip3 and xclip to use the copy/paste
 
  feature!
+
+
+
+# scanwifi
+
+**SYNOPSIS**
+
+ !scanwifi
+
+**DESCRIPTION**
+
+ Shell command for p which is installed in a razpass environment.
+
+ With !scanwifi you scan the environment for other wifi networks and show them
+
+ up.
+
+ Example:
+
+ [razpass] pshell\> !scanwifi
 
 
 
@@ -1478,6 +1630,24 @@
 
 
 
+# showconnections
+
+**SYNOPSIS**
+
+ !showconnections
+
+**DESCRIPTION**
+
+ Shell command for p which is installed in a razpass environment.
+
+ With !showconnections you show all configured network devices of the razpass.
+
+ Example:
+
+ [razpass] pshell\> !showconnections
+
+
+
 # showinvalidated
 
 **SYNOPSIS**
@@ -1709,6 +1879,26 @@
  A short overview of the database will be shown including number of accounts,
 
  encryption status, database name...
+
+
+
+# sudo passwd
+
+**SYNOPSIS**
+
+ !sudo passwd
+
+**DESCRIPTION**
+
+ Shell command for p which is installed in a razpass environment.
+
+ With this command you can change the password of the 'root' user of your
+
+ razpass device.
+
+ Example:
+
+ [razpass] pshell\> !sudo passwd
 
 
 
