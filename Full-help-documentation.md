@@ -672,7 +672,9 @@
 
 **DESCRIPTION**
 
- Copy password from UUID/searchstring to the clipboard.
+ Copy login name and then the password from UUID/searchstring to the
+
+ clipboard.
 
 
 
@@ -800,6 +802,20 @@
 
 
 
+# lat
+
+**SYNOPSIS**
+
+ lat
+
+**DESCRIPTION**
+
+ Alias for listaccounttypes.
+
+ Use 'help listaccounttypes' for more info.
+
+
+
 # list
 
 **SYNOPSIS**
@@ -809,6 +825,18 @@
 **DESCRIPTION**
 
  List all accounts ordered by the last change date.
+
+
+
+# listaccounttypes
+
+**SYNOPSIS**
+
+ listaccounttypes
+
+**DESCRIPTION**
+
+ List all account types.
 
 
 
@@ -1019,6 +1047,10 @@
  target. You can use the command 'setsshaccountuuid' to set the default ssh
 
  account UUID. The account has to have a connector type = 'ssh'.
+
+ Make sure that you add a trailing path seperator which works on the target
+
+ system ("/" or "/")!.
 
  Example account for a ssh connector:
 
@@ -1400,6 +1432,20 @@
 
 
 
+# sdc
+
+**SYNOPSIS**
+
+ sdc \<UUID\>
+
+**DESCRIPTION**
+
+ Alias for setdropboxaccountuuid.
+
+ Use 'help setdropboxaccountuuid' for more info.
+
+
+
 # search
 
 **SYNOPSIS**
@@ -1486,7 +1532,23 @@
 
  Set the default dropbox account uuid in the configuration. Whenever you run
 
- merge2dropbox, this UUID will be used as the default dropbox account.
+ merge2dropbox, this UUID will be used as the default dropbox account. You can
+
+ check the default connector with the command 'showconfig'.
+
+
+
+# setdropboxconnector
+
+**SYNOPSIS**
+
+ setdropboxconnector \<UUID\>
+
+**DESCRIPTION**
+
+ Alias for setdropboxaccountuuid.
+
+ Use 'help setdropboxaccountuuid' for more info.
 
 
 
@@ -1502,7 +1564,23 @@
 
  This account will be used if the command merge2file is called without an
 
- account UUID.
+ account UUID. You can check the default connector with the command
+
+ 'showconfig'.
+
+
+
+# setfileconnector
+
+**SYNOPSIS**
+
+ setfileconnector \<UUID\>|\<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ Alias for setfileaccountuuid.
+
+ Use 'help setfileaccountuuid' for more info.
 
 
 
@@ -1536,7 +1614,25 @@
 
  target.This account will be used if the command merge2ssh is called without
 
- an account UUID.
+ an account UUID. You can check the default connector with the command
+
+ 'showconfig'.
+
+ Use 'help merge2ssh' for more info.
+
+
+
+# setsshconnector
+
+**SYNOPSIS**
+
+ setsshconnector \<UUID\>|\<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ Alias for setsshaccountuuid.
+
+ Use 'help setsshaccountuuid' for more info.
 
 
 
@@ -1552,7 +1648,37 @@
 
  target.This account will be used if the command merge2webdav is called
 
- without an account UUID.
+ without an account UUID. You can check the default connector with the command
+
+ 'showconfig'.
+
+
+
+# setwebdavconnector
+
+**SYNOPSIS**
+
+ setwebdavconnector \<UUID\>|\<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ Alias for setwebdavaccountuuid.
+
+ Use 'help setwebdavaccountuuid' for more info.
+
+
+
+# sfc
+
+**SYNOPSIS**
+
+ sfc \<UUID\>|\<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ Alias for setfileaccountuuid.
+
+ Use 'help setfileaccountuuid' for more info.
 
 
 
@@ -1854,6 +1980,20 @@
 
 
 
+# ssc
+
+**SYNOPSIS**
+
+ ssc \<UUID\>|\<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ Alias for setsshaccountuuid.
+
+ Use 'help setsshaccountuuid' for more info.
+
+
+
 # st
 
 **SYNOPSIS**
@@ -1899,6 +2039,20 @@
  Example:
 
  [razpass] pshell\> !sudo passwd
+
+
+
+# swc
+
+**SYNOPSIS**
+
+ swc \<UUID\>|\<SEARCHSTRING\>
+
+**DESCRIPTION**
+
+ Alias for setwebdavaccountuuid.
+
+ Use 'help setwebdavaccountuuid' for more info.
 
 
 
