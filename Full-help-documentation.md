@@ -1050,7 +1050,7 @@
 
  Make sure that you add a trailing path seperator which works on the target
 
- system ("/" or "/")!.
+ system ("/" or "\")!.
 
  Example account for a ssh connector:
 
